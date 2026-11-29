@@ -5,22 +5,24 @@
    - 키워드는 공간에 떠오르고, 이어진 책들과 얇은 선으로 연결된다.
    ========================================================= */
 import * as THREE from 'three';
-import { coverOf, averageColor, drawCoverCanvas } from './cover.js?v=6';
+import { coverOf, averageColor, drawCoverCanvas } from './cover.js?v=8';
 
 const BOOK = { w: 96, h: 138, d: 16 };
 const BG = 0x0f1116;
 /** 책을 흩뿌리는 3D 격자: 칸 간격을 넓게 잡고, 칸마다 위치를 조금씩 흔든다 */
 const GRID = {
   cell: 460, // 칸 간격
-  cols: 10, // 좌우 칸 수
+  cols: 7, // 좌우 칸 수
   rows: 5, // 위아래 칸 수
   zStart: 1900, // 가장 앞 층 (시작 위치 뒤쪽까지 책이 있다)
-  layers: 12, // 앞뒤 층 수
+  layers: 8, // 앞뒤 층 수 → 7×5×8 = 280칸, 책 220권이면 대부분의 칸이 찬다
   jitter: 0.32, // 칸 안에서 흔드는 정도 (칸 간격 대비)
 };
 /** 카메라가 갈 수 있는 범위 */
 // 카메라는 책이 있는 공간 안에서만 움직여, 어느 쪽을 봐도 책이 보이게 한다
-const LIMIT = { x: 1700, y: 800, zNear: 1600, zFar: -3300 };
+const LIMIT = { x: 1250, y: 800, zNear: 1750, zFar: -1300 };
+/** 위아래로 고개를 돌릴 수 있는 최대 각도(라디안) — 너무 올려다보면 책이 없는 천장이 보인다 */
+const MAX_PITCH = 0.8;
 const START = new THREE.Vector3(0, 0, 1150);
 
 const rand = (min, max) => min + Math.random() * (max - min);
@@ -282,7 +284,7 @@ export function createScene({ root, labelsLayer, tooltip, getSpawnPoint, onSelec
       drag.y = e.clientY;
       // 공간을 손으로 잡아끄는 느낌: 끄는 방향으로 책들이 따라온다 (시선은 반대로 돈다)
       look.tYaw += dx * 0.0032;
-      look.tPitch = THREE.MathUtils.clamp(look.tPitch + dy * 0.0032, -1.2, 1.2);
+      look.tPitch = THREE.MathUtils.clamp(look.tPitch + dy * 0.0032, -MAX_PITCH, MAX_PITCH);
     }
   });
 
@@ -611,7 +613,7 @@ export function createScene({ root, labelsLayer, tooltip, getSpawnPoint, onSelec
     velocity = 0;
     fly = { from: camera.position.clone(), to: target.clone().addScaledVector(dir, -380), t: 0, duration: 1.1 };
     look.tYaw = Math.atan2(-dir.x, -dir.z);
-    look.tPitch = Math.asin(THREE.MathUtils.clamp(dir.y, -1, 1));
+    look.tPitch = THREE.MathUtils.clamp(Math.asin(THREE.MathUtils.clamp(dir.y, -1, 1)), -MAX_PITCH, MAX_PITCH);
     // 시선 각도가 크게 튀지 않도록 가장 가까운 방향으로 돈다
     while (look.tYaw - look.yaw > Math.PI) look.tYaw -= Math.PI * 2;
     while (look.tYaw - look.yaw < -Math.PI) look.tYaw += Math.PI * 2;

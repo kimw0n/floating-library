@@ -1,8 +1,8 @@
 /* =========================================================
    app.js — 데이터 불러오기, 키워드 검색, 책 정보 패널
    ========================================================= */
-import { createScene } from './scene.js?v=6';
-import { fillCover } from './cover.js?v=6';
+import { createScene } from './scene.js?v=8';
+import { fillCover } from './cover.js?v=8';
 
 const MAX_KEYWORDS = 6;
 const KEYWORD_COLORS = ['#d6c39a', '#9fb6cc', '#cfa3a6', '#a9c1a6', '#b6acd0', '#d3ae8a'];
