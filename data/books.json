@@ -1,0 +1,4190 @@
+{
+ "books": [
+  {
+   "id": 1,
+   "title": "채식주의자",
+   "author": "한강",
+   "year": 2007,
+   "country": "한국",
+   "genre": "소설",
+   "keywords": [
+    "폭력",
+    "여성",
+    "가족",
+    "몸",
+    "광기",
+    "자유"
+   ],
+   "description": "어느 날 고기를 먹지 않기로 한 영혜와, 그 선택을 받아들이지 못하는 주변 사람들의 이야기. 세 편의 연작으로 이루어져 있다.",
+   "cover": "images/covers/001.jpg",
+   "publisher": "창비",
+   "isbn": "9788936434595"
+  },
+  {
+   "id": 2,
+   "title": "소년이 온다",
+   "author": "한강",
+   "year": 2014,
+   "country": "한국",
+   "genre": "소설",
+   "keywords": [
+    "역사",
+    "폭력",
+    "죽음",
+    "기억",
+    "상실",
+    "5·18"
+   ],
+   "description": "1980년 5월 광주에서 희생된 중학생 동호와 주변 인물들의 목소리로 국가 폭력의 상처를 기록한 소설.",
+   "cover": "images/covers/002.jpg",
+   "publisher": "창비",
+   "isbn": "9788936434120"
+  },
+  {
+   "id": 3,
+   "title": "작별하지 않는다",
+   "author": "한강",
+   "year": 2021,
+   "country": "한국",
+   "genre": "소설",
+   "keywords": [
+    "역사",
+    "기억",
+    "제주",
+    "상실",
+    "우정",
+    "겨울"
+   ],
+   "description": "친구의 부탁으로 눈보라 치는 제주에 간 경하가 제주 4·3의 기억과 마주하는 이야기.",
+   "cover": "images/covers/003.jpg",
+   "publisher": "문학동네",
+   "isbn": "9788954682152"
+  },
+  {
+   "id": 4,
+   "title": "82년생 김지영",
+   "author": "조남주",
+   "year": 2016,
+   "country": "한국",
+   "genre": "소설",
+   "keywords": [
+    "여성",
+    "사회",
+    "가족",
+    "일상",
+    "차별"
+   ],
+   "description": "평범한 30대 여성 김지영의 삶을 통해 일상 속 성차별을 담담하게 보여주는 소설.",
+   "cover": "images/covers/004.jpg",
+   "publisher": "민음사",
+   "isbn": "9788937473135"
+  },
+  {
+   "id": 5,
+   "title": "아몬드",
+   "author": "손원평",
+   "year": 2017,
+   "country": "한국",
+   "genre": "소설",
+   "keywords": [
+    "성장",
+    "감정",
+    "청춘",
+    "우정",
+    "마음",
+    "학교"
+   ],
+   "description": "감정을 잘 느끼지 못하는 소년 윤재가 정반대 성향의 친구 곤이를 만나 변해 가는 성장 이야기.",
+   "cover": "images/covers/005.jpg",
+   "publisher": "창비",
+   "isbn": "9788936434267"
+  },
+  {
+   "id": 6,
+   "title": "불편한 편의점",
+   "author": "김호연",
+   "year": 2021,
+   "country": "한국",
+   "genre": "소설",
+   "keywords": [
+    "위로",
+    "일상",
+    "관계",
+    "치유",
+    "도시"
+   ],
+   "description": "서울 청파동의 작은 편의점에 야간 알바로 들어온 독고 씨와 손님들이 서로를 조금씩 바꿔 가는 이야기.",
+   "cover": "images/covers/006.jpg",
+   "publisher": "나무옆의자",
+   "isbn": "9791161571188"
+  },
+  {
+   "id": 7,
+   "title": "달러구트 꿈 백화점",
+   "author": "이미예",
+   "year": 2020,
+   "country": "한국",
+   "genre": "판타지",
+   "keywords": [
+    "꿈",
+    "판타지",
+    "위로",
+    "상상력",
+    "일"
+   ],
+   "description": "잠들어야만 갈 수 있는 마을의 꿈 백화점에서 일하게 된 신입 직원 페니의 이야기.",
+   "cover": "images/covers/007.jpg",
+   "publisher": "팩토리나인",
+   "isbn": "9791165341909"
+  },
+  {
+   "id": 8,
+   "title": "미드나잇 라이브러리",
+   "author": "매트 헤이그",
+   "year": 2020,
+   "country": "영국",
+   "genre": "소설",
+   "keywords": [
+    "선택",
+    "후회",
+    "도서관",
+    "판타지",
+    "위로"
+   ],
+   "description": "삶과 죽음 사이의 도서관에서, 다른 선택을 했을 때의 인생들을 한 권씩 살아 보는 노라의 이야기.",
+   "cover": "images/covers/008.jpg",
+   "publisher": "인플루엔셜",
+   "isbn": "9791191056556"
+  },
+  {
+   "id": 9,
+   "title": "어린 왕자",
+   "author": "앙투안 드 생텍쥐페리",
+   "year": 1943,
+   "country": "프랑스",
+   "genre": "고전",
+   "keywords": [
+    "우정",
+    "사랑",
+    "어른",
+    "아이",
+    "우주",
+    "여행"
+   ],
+   "description": "사막에 불시착한 조종사가 작은 별에서 온 왕자를 만나 어른이 잊어버린 것들을 떠올리는 이야기.",
+   "cover": "images/covers/009.jpg",
+   "publisher": "열린책들",
+   "isbn": "9788932917245"
+  },
+  {
+   "id": 10,
+   "title": "데미안",
+   "author": "헤르만 헤세",
+   "year": 1919,
+   "country": "독일",
+   "genre": "고전",
+   "keywords": [
+    "성장",
+    "정체성",
+    "청춘",
+    "철학",
+    "자아"
+   ],
+   "description": "소년 싱클레어가 친구 데미안을 만나 밝은 세계와 어두운 세계 사이에서 자신을 찾아가는 성장 소설.",
+   "cover": "images/covers/010.jpg",
+   "publisher": "민음사",
+   "isbn": "9788937460449"
+  },
+  {
+   "id": 11,
+   "title": "1984",
+   "author": "조지 오웰",
+   "year": 1949,
+   "country": "영국",
+   "genre": "고전",
+   "keywords": [
+    "디스토피아",
+    "감시",
+    "권력",
+    "자유",
+    "진실"
+   ],
+   "description": "빅 브라더가 모든 것을 감시하는 나라에서 기록을 고치는 일을 하는 윈스턴의 조용한 반란.",
+   "cover": "images/covers/011.jpg",
+   "publisher": "민음사",
+   "isbn": "9788937460777"
+  },
+  {
+   "id": 12,
+   "title": "동물농장",
+   "author": "조지 오웰",
+   "year": 1945,
+   "country": "영국",
+   "genre": "고전",
+   "keywords": [
+    "권력",
+    "동물",
+    "풍자",
+    "혁명",
+    "정치"
+   ],
+   "description": "인간을 몰아낸 동물들이 세운 농장이 점점 처음의 이상과 멀어지는 과정을 그린 우화.",
+   "cover": "images/covers/012.jpg",
+   "publisher": "민음사",
+   "isbn": "9788937460050"
+  },
+  {
+   "id": 13,
+   "title": "멋진 신세계",
+   "author": "올더스 헉슬리",
+   "year": 1932,
+   "country": "영국",
+   "genre": "고전",
+   "keywords": [
+    "디스토피아",
+    "행복",
+    "과학",
+    "통제",
+    "자유"
+   ],
+   "description": "사람이 공장에서 만들어지고 모두가 행복하도록 설계된 미래 사회의 그늘.",
+   "cover": "images/covers/013.jpg",
+   "publisher": "문예출판사",
+   "isbn": "9788931024029"
+  },
+  {
+   "id": 14,
+   "title": "호밀밭의 파수꾼",
+   "author": "J. D. 샐린저",
+   "year": 1951,
+   "country": "미국",
+   "genre": "고전",
+   "keywords": [
+    "청춘",
+    "고독",
+    "성장",
+    "도시",
+    "방황"
+   ],
+   "description": "학교에서 쫓겨난 열여섯 살 홀든이 뉴욕을 떠돌며 보낸 며칠.",
+   "cover": "images/covers/014.jpg",
+   "publisher": "민음사",
+   "isbn": "9788937460470"
+  },
+  {
+   "id": 15,
+   "title": "위대한 개츠비",
+   "author": "F. 스콧 피츠제럴드",
+   "year": 1925,
+   "country": "미국",
+   "genre": "고전",
+   "keywords": [
+    "사랑",
+    "돈",
+    "꿈",
+    "계급",
+    "파티"
+   ],
+   "description": "화려한 파티를 여는 수수께끼의 부자 개츠비와, 그가 평생 붙잡으려 한 사랑.",
+   "cover": "images/covers/015.jpg",
+   "publisher": "민음사",
+   "isbn": "9788937460753"
+  },
+  {
+   "id": 16,
+   "title": "노인과 바다",
+   "author": "어니스트 헤밍웨이",
+   "year": 1952,
+   "country": "미국",
+   "genre": "고전",
+   "keywords": [
+    "바다",
+    "고독",
+    "의지",
+    "자연",
+    "노년"
+   ],
+   "description": "오랫동안 고기를 잡지 못한 늙은 어부 산티아고가 거대한 청새치와 벌이는 사흘간의 싸움.",
+   "cover": "images/covers/016.jpg",
+   "publisher": "민음사",
+   "isbn": "9788937462788"
+  },
+  {
+   "id": 17,
+   "title": "죄와 벌",
+   "author": "표도르 도스토옙스키",
+   "year": 1866,
+   "country": "러시아",
+   "genre": "고전",
+   "keywords": [
+    "범죄",
+    "죄책감",
+    "정의",
+    "심리",
+    "구원"
+   ],
+   "description": "가난한 대학생 라스콜니코프가 '비범한 인간'이라는 생각에 사로잡혀 저지른 범죄와 그 뒤의 고통.",
+   "cover": "images/covers/017.jpg",
+   "publisher": "민음사",
+   "isbn": "9788937462849"
+  },
+  {
+   "id": 18,
+   "title": "카라마조프가의 형제들",
+   "author": "표도르 도스토옙스키",
+   "year": 1880,
+   "country": "러시아",
+   "genre": "고전",
+   "keywords": [
+    "가족",
+    "종교",
+    "철학",
+    "죄책감",
+    "형제"
+   ],
+   "description": "아버지 표도르와 성격이 전혀 다른 세 형제를 둘러싸고 신과 인간, 죄를 묻는 대작.",
+   "cover": "images/covers/018.jpg",
+   "publisher": "민음사",
+   "isbn": "9788937461545"
+  },
+  {
+   "id": 19,
+   "title": "안나 카레니나",
+   "author": "레프 톨스토이",
+   "year": 1877,
+   "country": "러시아",
+   "genre": "고전",
+   "keywords": [
+    "사랑",
+    "가족",
+    "사회",
+    "결혼",
+    "운명"
+   ],
+   "description": "사랑을 위해 사회의 규칙을 넘어선 안나와, 삶의 의미를 찾아 헤매는 레빈의 이야기.",
+   "cover": "images/covers/019.jpg",
+   "publisher": "열린책들",
+   "isbn": "9788932923963"
+  },
+  {
+   "id": 20,
+   "title": "오만과 편견",
+   "author": "제인 오스틴",
+   "year": 1813,
+   "country": "영국",
+   "genre": "고전",
+   "keywords": [
+    "사랑",
+    "결혼",
+    "계급",
+    "오해",
+    "여성"
+   ],
+   "description": "재치 있는 엘리자베스와 오만해 보이는 다아시가 서로에 대한 편견을 깨 가는 연애 소설.",
+   "cover": "images/covers/020.jpg",
+   "publisher": "민음사",
+   "isbn": "9788937460883"
+  },
+  {
+   "id": 21,
+   "title": "제인 에어",
+   "author": "샬럿 브론테",
+   "year": 1847,
+   "country": "영국",
+   "genre": "고전",
+   "keywords": [
+    "여성",
+    "사랑",
+    "성장",
+    "자유",
+    "고아"
+   ],
+   "description": "고아로 자란 제인이 가정교사가 되어 사랑과 자존 사이에서 스스로의 길을 선택하는 이야기.",
+   "cover": "images/covers/021.jpg",
+   "publisher": "민음사",
+   "isbn": "9788937461095"
+  },
+  {
+   "id": 22,
+   "title": "폭풍의 언덕",
+   "author": "에밀리 브론테",
+   "year": 1847,
+   "country": "영국",
+   "genre": "고전",
+   "keywords": [
+    "사랑",
+    "복수",
+    "광기",
+    "가족",
+    "자연"
+   ],
+   "description": "황량한 요크셔 언덕 위, 히스클리프와 캐서린의 격렬한 사랑과 대를 잇는 복수.",
+   "cover": "images/covers/022.jpg",
+   "publisher": "민음사",
+   "isbn": "9788937461187"
+  },
+  {
+   "id": 23,
+   "title": "프랑켄슈타인",
+   "author": "메리 셸리",
+   "year": 1818,
+   "country": "영국",
+   "genre": "고전",
+   "keywords": [
+    "과학",
+    "생명",
+    "창조",
+    "고독",
+    "괴물"
+   ],
+   "description": "생명을 만들어 낸 과학자 빅터와 버림받은 피조물이 서로를 쫓는 이야기. SF의 출발점으로 꼽힌다.",
+   "cover": "images/covers/023.jpg",
+   "publisher": "문학동네",
+   "isbn": "9788954618373"
+  },
+  {
+   "id": 24,
+   "title": "변신",
+   "author": "프란츠 카프카",
+   "year": 1915,
+   "country": "체코",
+   "genre": "고전",
+   "keywords": [
+    "가족",
+    "소외",
+    "노동",
+    "부조리",
+    "몸"
+   ],
+   "description": "어느 아침 거대한 벌레로 변해 버린 영업사원 그레고르와, 그를 대하는 가족의 변화.",
+   "cover": "images/covers/024.jpg",
+   "publisher": "문학동네",
+   "isbn": "9788954600200"
+  },
+  {
+   "id": 25,
+   "title": "이방인",
+   "author": "알베르 카뮈",
+   "year": 1942,
+   "country": "프랑스",
+   "genre": "고전",
+   "keywords": [
+    "부조리",
+    "죽음",
+    "고독",
+    "철학",
+    "바다"
+   ],
+   "description": "어머니의 장례식에서도 울지 않은 뫼르소가 한낮의 해변에서 일으킨 사건과 재판.",
+   "cover": "images/covers/025.jpg",
+   "publisher": "민음사",
+   "isbn": "9788937443848"
+  },
+  {
+   "id": 26,
+   "title": "페스트",
+   "author": "알베르 카뮈",
+   "year": 1947,
+   "country": "프랑스",
+   "genre": "고전",
+   "keywords": [
+    "전염병",
+    "연대",
+    "죽음",
+    "도시",
+    "부조리"
+   ],
+   "description": "전염병으로 봉쇄된 도시 오랑에서 각자의 방식으로 재앙에 맞서는 사람들.",
+   "cover": "images/covers/026.jpg",
+   "publisher": "민음사",
+   "isbn": "9788937462672"
+  },
+  {
+   "id": 27,
+   "title": "노르웨이의 숲",
+   "author": "무라카미 하루키",
+   "year": 1987,
+   "country": "일본",
+   "genre": "소설",
+   "keywords": [
+    "청춘",
+    "사랑",
+    "상실",
+    "죽음",
+    "고독"
+   ],
+   "description": "1960년대 말 도쿄, 대학생 와타나베가 두 여성 사이에서 겪는 사랑과 상실.",
+   "cover": "images/covers/027.jpg",
+   "publisher": "민음사",
+   "isbn": "9788937434488"
+  },
+  {
+   "id": 28,
+   "title": "해변의 카프카",
+   "author": "무라카미 하루키",
+   "year": 2002,
+   "country": "일본",
+   "genre": "소설",
+   "keywords": [
+    "성장",
+    "여행",
+    "운명",
+    "판타지",
+    "도서관"
+   ],
+   "description": "열다섯 살에 집을 나온 소년 카프카와 고양이와 말하는 노인 나카타의 이야기가 교차한다.",
+   "cover": "images/covers/028.jpg",
+   "publisher": "문학사상",
+   "isbn": "9788970125466"
+  },
+  {
+   "id": 29,
+   "title": "인간 실격",
+   "author": "다자이 오사무",
+   "year": 1948,
+   "country": "일본",
+   "genre": "고전",
+   "keywords": [
+    "고독",
+    "정체성",
+    "절망",
+    "심리",
+    "관계"
+   ],
+   "description": "사람들 앞에서 늘 광대를 연기하며 살아온 요조의 수기 형식 고백.",
+   "cover": "images/covers/029.jpg",
+   "publisher": "민음사",
+   "isbn": "9788937461033"
+  },
+  {
+   "id": 30,
+   "title": "나미야 잡화점의 기적",
+   "author": "히가시노 게이고",
+   "year": 2012,
+   "country": "일본",
+   "genre": "소설",
+   "keywords": [
+    "위로",
+    "편지",
+    "시간",
+    "고민",
+    "기적"
+   ],
+   "description": "폐가가 된 잡화점에 숨어든 세 청년에게 과거로부터 고민 상담 편지가 도착한다.",
+   "cover": "images/covers/030.jpg",
+   "publisher": "현대문학",
+   "isbn": "9788972756194"
+  },
+  {
+   "id": 31,
+   "title": "용의자 X의 헌신",
+   "author": "히가시노 게이고",
+   "year": 2005,
+   "country": "일본",
+   "genre": "미스터리",
+   "keywords": [
+    "추리",
+    "범죄",
+    "사랑",
+    "수학",
+    "헌신"
+   ],
+   "description": "천재 수학자 이시가미가 이웃 모녀를 위해 설계한 알리바이와 물리학자 유가와의 대결.",
+   "cover": "images/covers/031.jpg",
+   "publisher": "재인",
+   "isbn": "9788990982704"
+  },
+  {
+   "id": 32,
+   "title": "키친",
+   "author": "요시모토 바나나",
+   "year": 1988,
+   "country": "일본",
+   "genre": "소설",
+   "keywords": [
+    "상실",
+    "치유",
+    "가족",
+    "음식",
+    "위로"
+   ],
+   "description": "하나뿐인 가족을 잃은 미카게가 부엌이라는 공간에서 조금씩 다시 살아갈 힘을 얻는 이야기.",
+   "cover": "images/covers/032.jpg",
+   "publisher": "민음사",
+   "isbn": "9788937403170"
+  },
+  {
+   "id": 33,
+   "title": "백년의 고독",
+   "author": "가브리엘 가르시아 마르케스",
+   "year": 1967,
+   "country": "콜롬비아",
+   "genre": "고전",
+   "keywords": [
+    "가족",
+    "역사",
+    "고독",
+    "마술적 리얼리즘",
+    "시간"
+   ],
+   "description": "가상의 마을 마콘도를 세운 부엔디아 가문의 백 년, 여러 세대에 걸친 이야기.",
+   "cover": "images/covers/033.jpg",
+   "publisher": "민음사",
+   "isbn": "9788937460340"
+  },
+  {
+   "id": 34,
+   "title": "연금술사",
+   "author": "파울로 코엘료",
+   "year": 1988,
+   "country": "브라질",
+   "genre": "소설",
+   "keywords": [
+    "꿈",
+    "여행",
+    "운명",
+    "모험",
+    "사막"
+   ],
+   "description": "양치기 산티아고가 꿈에서 본 보물을 찾아 이집트 피라미드로 떠나는 여정.",
+   "cover": "images/covers/034.jpg",
+   "publisher": "문학동네",
+   "isbn": "9788982814471"
+  },
+  {
+   "id": 35,
+   "title": "앵무새 죽이기",
+   "author": "하퍼 리",
+   "year": 1960,
+   "country": "미국",
+   "genre": "고전",
+   "keywords": [
+    "정의",
+    "차별",
+    "성장",
+    "가족",
+    "재판"
+   ],
+   "description": "흑인 청년을 변호하는 아버지 애티커스를 지켜보며 편견과 정의를 배워 가는 소녀 스카웃의 이야기.",
+   "cover": "images/covers/035.jpg",
+   "publisher": "열린책들",
+   "isbn": "9788932917207"
+  },
+  {
+   "id": 36,
+   "title": "해리 포터와 마법사의 돌",
+   "author": "J. K. 롤링",
+   "year": 1997,
+   "country": "영국",
+   "genre": "판타지",
+   "keywords": [
+    "마법",
+    "우정",
+    "학교",
+    "성장",
+    "모험"
+   ],
+   "description": "자신이 마법사라는 사실을 알게 된 열한 살 해리가 호그와트에 입학하며 시작되는 이야기.",
+   "cover": "images/covers/036.jpg",
+   "publisher": "문학수첩",
+   "isbn": "9791193790403"
+  },
+  {
+   "id": 37,
+   "title": "반지의 제왕",
+   "author": "J. R. R. 톨킨",
+   "year": 1954,
+   "country": "영국",
+   "genre": "판타지",
+   "keywords": [
+    "모험",
+    "우정",
+    "전쟁",
+    "권력",
+    "여행"
+   ],
+   "description": "절대 반지를 파괴하기 위해 호빗 프로도와 동료들이 떠나는 긴 원정.",
+   "cover": "images/covers/037.jpg",
+   "publisher": "황금가지",
+   "isbn": "9788982732881"
+  },
+  {
+   "id": 38,
+   "title": "호빗",
+   "author": "J. R. R. 톨킨",
+   "year": 1937,
+   "country": "영국",
+   "genre": "판타지",
+   "keywords": [
+    "모험",
+    "여행",
+    "용",
+    "보물",
+    "성장"
+   ],
+   "description": "집을 사랑하는 호빗 빌보가 난쟁이들과 함께 용이 지키는 보물을 찾아 떠난다.",
+   "cover": "images/covers/038.jpg",
+   "publisher": "아르테(arte)",
+   "isbn": "9788950992521"
+  },
+  {
+   "id": 39,
+   "title": "나니아 연대기: 사자와 마녀와 옷장",
+   "author": "C. S. 루이스",
+   "year": 1950,
+   "country": "영국",
+   "genre": "판타지",
+   "keywords": [
+    "마법",
+    "모험",
+    "아이",
+    "형제",
+    "겨울"
+   ],
+   "description": "옷장 너머 영원한 겨울에 갇힌 나라 나니아로 들어간 네 남매의 모험.",
+   "cover": "images/covers/039.jpg",
+   "publisher": "시공주니어",
+   "isbn": "9788952723161"
+  },
+  {
+   "id": 40,
+   "title": "이상한 나라의 앨리스",
+   "author": "루이스 캐럴",
+   "year": 1865,
+   "country": "영국",
+   "genre": "고전",
+   "keywords": [
+    "상상력",
+    "꿈",
+    "모험",
+    "아이",
+    "말장난"
+   ],
+   "description": "토끼 굴에 빠진 앨리스가 말도 안 되는 규칙이 가득한 세계를 헤매는 이야기.",
+   "cover": "images/covers/040.jpg",
+   "publisher": "위즈덤하우스",
+   "isbn": "9791175911437"
+  },
+  {
+   "id": 41,
+   "title": "샬롯의 거미줄",
+   "author": "E. B. 화이트",
+   "year": 1952,
+   "country": "미국",
+   "genre": "동화",
+   "keywords": [
+    "우정",
+    "동물",
+    "죽음",
+    "생명",
+    "농장"
+   ],
+   "description": "아기 돼지 윌버를 구하기 위해 거미 샬롯이 거미줄에 글자를 짜 넣는 이야기.",
+   "cover": "images/covers/041.jpg",
+   "publisher": "시공주니어",
+   "isbn": "9788952787590"
+  },
+  {
+   "id": 42,
+   "title": "모모",
+   "author": "미하엘 엔데",
+   "year": 1973,
+   "country": "독일",
+   "genre": "동화",
+   "keywords": [
+    "시간",
+    "우정",
+    "도시",
+    "경청",
+    "상상력"
+   ],
+   "description": "사람들의 시간을 훔치는 회색 신사들에 맞서, 남의 말을 잘 들어 주는 소녀 모모가 시간을 되찾는다.",
+   "cover": "images/covers/042.jpg",
+   "publisher": "비룡소",
+   "isbn": "9788949190020"
+  },
+  {
+   "id": 43,
+   "title": "끝없는 이야기",
+   "author": "미하엘 엔데",
+   "year": 1979,
+   "country": "독일",
+   "genre": "판타지",
+   "keywords": [
+    "책",
+    "상상력",
+    "모험",
+    "성장",
+    "판타지"
+   ],
+   "description": "책을 읽던 소년 바스티안이 이야기 속 나라 환상계로 빨려 들어가는 이야기.",
+   "cover": "images/covers/043.jpg",
+   "publisher": "비룡소",
+   "isbn": "9788949170602"
+  },
+  {
+   "id": 44,
+   "title": "빨간 머리 앤",
+   "author": "L. M. 몽고메리",
+   "year": 1908,
+   "country": "캐나다",
+   "genre": "고전",
+   "keywords": [
+    "상상력",
+    "성장",
+    "우정",
+    "가족",
+    "자연"
+   ],
+   "description": "남자아이 대신 초록 지붕 집에 오게 된 수다쟁이 고아 소녀 앤의 성장기.",
+   "cover": "images/covers/044.jpg",
+   "publisher": "비룡소",
+   "isbn": "9788949141237"
+  },
+  {
+   "id": 45,
+   "title": "작은 아씨들",
+   "author": "루이자 메이 올컷",
+   "year": 1868,
+   "country": "미국",
+   "genre": "고전",
+   "keywords": [
+    "자매",
+    "가족",
+    "성장",
+    "여성",
+    "꿈"
+   ],
+   "description": "남북전쟁 시기, 성격이 제각각인 마치 가의 네 자매가 어른이 되어 가는 이야기.",
+   "cover": "images/covers/045.jpg",
+   "publisher": "열린책들",
+   "isbn": "9788932912783"
+  },
+  {
+   "id": 46,
+   "title": "파리대왕",
+   "author": "윌리엄 골딩",
+   "year": 1954,
+   "country": "영국",
+   "genre": "고전",
+   "keywords": [
+    "아이",
+    "폭력",
+    "무인도",
+    "권력",
+    "인간"
+   ],
+   "description": "무인도에 고립된 소년들이 스스로 질서를 만들려다 점점 무너져 가는 이야기.",
+   "cover": "images/covers/046.jpg",
+   "publisher": "민음사",
+   "isbn": "9788937460197"
+  },
+  {
+   "id": 47,
+   "title": "화씨 451",
+   "author": "레이 브래드버리",
+   "year": 1953,
+   "country": "미국",
+   "genre": "SF",
+   "keywords": [
+    "디스토피아",
+    "책",
+    "검열",
+    "자유",
+    "미래"
+   ],
+   "description": "책을 불태우는 것이 방화수의 일인 미래, 몬태그가 몰래 책을 읽기 시작한다.",
+   "cover": "images/covers/047.jpg",
+   "publisher": "황금가지",
+   "isbn": "9788982739088"
+  },
+  {
+   "id": 48,
+   "title": "시녀 이야기",
+   "author": "마거릿 애트우드",
+   "year": 1985,
+   "country": "캐나다",
+   "genre": "SF",
+   "keywords": [
+    "디스토피아",
+    "여성",
+    "권력",
+    "자유",
+    "종교"
+   ],
+   "description": "여성의 권리를 모두 빼앗은 신정 국가 길리어드에서 '시녀'로 살아가는 한 여성의 기록.",
+   "cover": "images/covers/048.jpg",
+   "publisher": "황금가지",
+   "isbn": "9791158883843"
+  },
+  {
+   "id": 49,
+   "title": "나를 보내지 마",
+   "author": "가즈오 이시구로",
+   "year": 2005,
+   "country": "영국",
+   "genre": "소설",
+   "keywords": [
+    "기억",
+    "우정",
+    "운명",
+    "생명",
+    "사랑",
+    "학교"
+   ],
+   "description": "기숙학교 헤일셤에서 함께 자란 캐시와 친구들이 자신들의 정해진 운명을 조금씩 알아 간다.",
+   "cover": "images/covers/049.jpg",
+   "publisher": "민음사",
+   "isbn": "9788937444371"
+  },
+  {
+   "id": 50,
+   "title": "남아 있는 나날",
+   "author": "가즈오 이시구로",
+   "year": 1989,
+   "country": "영국",
+   "genre": "소설",
+   "keywords": [
+    "기억",
+    "일",
+    "후회",
+    "여행",
+    "품위"
+   ],
+   "description": "평생 한 저택을 섬긴 집사 스티븐스가 여행길에서 지난 삶을 돌아본다.",
+   "cover": "images/covers/050.jpg",
+   "publisher": "민음사",
+   "isbn": "9788937463884"
+  },
+  {
+   "id": 51,
+   "title": "클라라와 태양",
+   "author": "가즈오 이시구로",
+   "year": 2021,
+   "country": "영국",
+   "genre": "SF",
+   "keywords": [
+    "AI",
+    "사랑",
+    "가족",
+    "로봇",
+    "희망"
+   ],
+   "description": "아이들의 친구로 만들어진 인공지능 로봇 클라라가 병약한 소녀 조시를 지켜보는 이야기.",
+   "cover": "images/covers/051.jpg",
+   "publisher": "민음사",
+   "isbn": "9788937417566"
+  },
+  {
+   "id": 52,
+   "title": "듄",
+   "author": "프랭크 허버트",
+   "year": 1965,
+   "country": "미국",
+   "genre": "SF",
+   "keywords": [
+    "우주",
+    "사막",
+    "권력",
+    "운명",
+    "생태"
+   ],
+   "description": "우주에서 가장 귀한 자원이 나는 사막 행성 아라키스를 둘러싼 가문들의 권력 다툼.",
+   "cover": "images/covers/052.jpg",
+   "publisher": "황금가지",
+   "isbn": "9788982733512"
+  },
+  {
+   "id": 53,
+   "title": "파운데이션",
+   "author": "아이작 아시모프",
+   "year": 1951,
+   "country": "미국",
+   "genre": "SF",
+   "keywords": [
+    "우주",
+    "미래",
+    "제국",
+    "수학",
+    "역사"
+   ],
+   "description": "은하 제국의 몰락을 예측한 수학자 해리 셀던이 암흑기를 줄이기 위해 세운 계획.",
+   "cover": "images/covers/053.jpg",
+   "publisher": "황금가지",
+   "isbn": "9788960177567"
+  },
+  {
+   "id": 54,
+   "title": "은하수를 여행하는 히치하이커를 위한 안내서",
+   "author": "더글러스 애덤스",
+   "year": 1979,
+   "country": "영국",
+   "genre": "SF",
+   "keywords": [
+    "우주",
+    "유머",
+    "여행",
+    "모험",
+    "풍자"
+   ],
+   "description": "지구가 철거당하기 직전 외계인 친구 덕에 탈출한 아서 덴트의 엉뚱한 우주 여행.",
+   "cover": "images/covers/054.jpg",
+   "publisher": "책세상",
+   "isbn": "9788970134796"
+  },
+  {
+   "id": 55,
+   "title": "마션",
+   "author": "앤디 위어",
+   "year": 2011,
+   "country": "미국",
+   "genre": "SF",
+   "keywords": [
+    "우주",
+    "화성",
+    "생존",
+    "과학",
+    "유머"
+   ],
+   "description": "화성에 홀로 남겨진 식물학자 마크 와트니가 과학 지식만으로 살아남는 이야기.",
+   "cover": "images/covers/055.jpg",
+   "publisher": "알에이치코리아",
+   "isbn": "9788925556789"
+  },
+  {
+   "id": 56,
+   "title": "프로젝트 헤일메리",
+   "author": "앤디 위어",
+   "year": 2021,
+   "country": "미국",
+   "genre": "SF",
+   "keywords": [
+    "우주",
+    "과학",
+    "우정",
+    "생존",
+    "기억"
+   ],
+   "description": "기억을 잃은 채 우주선에서 깨어난 과학 교사가 태양을 구할 임무를 떠올려 간다.",
+   "cover": "images/covers/056.jpg",
+   "publisher": "알에이치코리아",
+   "isbn": "9788925588735"
+  },
+  {
+   "id": 57,
+   "title": "삼체",
+   "author": "류츠신",
+   "year": 2008,
+   "country": "중국",
+   "genre": "SF",
+   "keywords": [
+    "우주",
+    "외계",
+    "과학",
+    "역사",
+    "문명"
+   ],
+   "description": "문화대혁명의 상처에서 시작해 외계 문명과의 접촉으로 이어지는 중국 SF 대작.",
+   "cover": "images/covers/057.jpg",
+   "publisher": "자음과모음",
+   "isbn": "9788954442695"
+  },
+  {
+   "id": 58,
+   "title": "당신 인생의 이야기",
+   "author": "테드 창",
+   "year": 2002,
+   "country": "미국",
+   "genre": "SF",
+   "keywords": [
+    "언어",
+    "시간",
+    "외계",
+    "과학",
+    "선택"
+   ],
+   "description": "외계 언어를 해독하는 언어학자의 이야기를 비롯해 과학과 철학을 엮은 단편집.",
+   "cover": "images/covers/058.jpg",
+   "publisher": "엘리",
+   "isbn": "9788956057842"
+  },
+  {
+   "id": 59,
+   "title": "우리가 빛의 속도로 갈 수 없다면",
+   "author": "김초엽",
+   "year": 2019,
+   "country": "한국",
+   "genre": "SF",
+   "keywords": [
+    "우주",
+    "그리움",
+    "과학",
+    "이별",
+    "위로"
+   ],
+   "description": "우주와 과학을 배경으로 소외된 존재들에 대한 따뜻한 시선을 담은 SF 단편집.",
+   "cover": "images/covers/059.jpg",
+   "publisher": "허블",
+   "isbn": "9791190090018"
+  },
+  {
+   "id": 60,
+   "title": "지구 끝의 온실",
+   "author": "김초엽",
+   "year": 2021,
+   "country": "한국",
+   "genre": "SF",
+   "keywords": [
+    "환경",
+    "식물",
+    "재난",
+    "연대",
+    "미래"
+   ],
+   "description": "더스트 재난 이후의 세계, 이상한 식물 모스바나의 비밀을 쫓는 이야기.",
+   "cover": "images/covers/060.jpg",
+   "publisher": "자이언트북스",
+   "isbn": "9791191824001"
+  },
+  {
+   "id": 61,
+   "title": "셜록 홈즈: 주홍색 연구",
+   "author": "아서 코넌 도일",
+   "year": 1887,
+   "country": "영국",
+   "genre": "미스터리",
+   "keywords": [
+    "추리",
+    "범죄",
+    "우정",
+    "런던",
+    "탐정"
+   ],
+   "description": "아프가니스탄에서 돌아온 군의관 왓슨이 괴짜 탐정 홈즈를 처음 만나 함께 사건을 쫓는다.",
+   "cover": "images/covers/061.jpg",
+   "publisher": "현대문학",
+   "isbn": "9788972756347"
+  },
+  {
+   "id": 62,
+   "title": "그리고 아무도 없었다",
+   "author": "애거사 크리스티",
+   "year": 1939,
+   "country": "영국",
+   "genre": "미스터리",
+   "keywords": [
+    "추리",
+    "범죄",
+    "섬",
+    "죄책감",
+    "심판"
+   ],
+   "description": "외딴섬에 초대된 열 명이 동요 가사에 맞춰 한 명씩 사라진다.",
+   "cover": "images/covers/062.jpg",
+   "publisher": "황금가지",
+   "isbn": "9788960177758"
+  },
+  {
+   "id": 63,
+   "title": "오리엔트 특급 살인",
+   "author": "애거사 크리스티",
+   "year": 1934,
+   "country": "영국",
+   "genre": "미스터리",
+   "keywords": [
+    "추리",
+    "범죄",
+    "기차",
+    "정의",
+    "탐정"
+   ],
+   "description": "눈 속에 멈춰 선 열차 안에서 일어난 살인, 탐정 푸아로가 승객 모두를 의심한다.",
+   "cover": "images/covers/063.jpg",
+   "publisher": "황금가지",
+   "isbn": "9788960177765"
+  },
+  {
+   "id": 64,
+   "title": "장미의 이름",
+   "author": "움베르토 에코",
+   "year": 1980,
+   "country": "이탈리아",
+   "genre": "미스터리",
+   "keywords": [
+    "추리",
+    "종교",
+    "책",
+    "도서관",
+    "중세"
+   ],
+   "description": "14세기 이탈리아의 수도원에서 일어난 연쇄 죽음과 비밀스러운 장서관을 둘러싼 추리.",
+   "cover": "images/covers/064.jpg",
+   "publisher": "열린책들",
+   "isbn": "9788932922973"
+  },
+  {
+   "id": 65,
+   "title": "향수",
+   "author": "파트리크 쥐스킨트",
+   "year": 1985,
+   "country": "독일",
+   "genre": "소설",
+   "keywords": [
+    "향기",
+    "광기",
+    "범죄",
+    "천재",
+    "집착"
+   ],
+   "description": "냄새로 세상을 이해하는 천재 그르누이가 완벽한 향수를 만들기 위해 벌이는 섬뜩한 이야기.",
+   "cover": "images/covers/065.jpg",
+   "publisher": "열린책들",
+   "isbn": "9788932903187"
+  },
+  {
+   "id": 66,
+   "title": "토지",
+   "author": "박경리",
+   "year": 1969,
+   "country": "한국",
+   "genre": "소설",
+   "keywords": [
+    "역사",
+    "가족",
+    "운명",
+    "대하소설",
+    "땅"
+   ],
+   "description": "경남 하동 평사리 최참판댁을 중심으로 구한말부터 해방까지를 그린 대하소설.",
+   "cover": "images/covers/066.jpg",
+   "publisher": "솔",
+   "isbn": "9788985062350"
+  },
+  {
+   "id": 67,
+   "title": "난장이가 쏘아올린 작은 공",
+   "author": "조세희",
+   "year": 1978,
+   "country": "한국",
+   "genre": "소설",
+   "keywords": [
+    "계급",
+    "노동",
+    "도시",
+    "가난",
+    "가족"
+   ],
+   "description": "재개발로 집을 잃게 된 난장이 가족을 통해 1970년대 산업화의 그늘을 그린 연작.",
+   "cover": "images/covers/067.jpg",
+   "publisher": "이성과힘",
+   "isbn": "9788995151228"
+  },
+  {
+   "id": 68,
+   "title": "엄마를 부탁해",
+   "author": "신경숙",
+   "year": 2008,
+   "country": "한국",
+   "genre": "소설",
+   "keywords": [
+    "가족",
+    "엄마",
+    "상실",
+    "기억",
+    "후회"
+   ],
+   "description": "서울역에서 엄마를 잃어버린 가족들이 엄마의 삶을 처음으로 되짚어 본다.",
+   "cover": "images/covers/068.jpg",
+   "publisher": "창비",
+   "isbn": "9788936433673"
+  },
+  {
+   "id": 69,
+   "title": "살인자의 기억법",
+   "author": "김영하",
+   "year": 2013,
+   "country": "한국",
+   "genre": "소설",
+   "keywords": [
+    "기억",
+    "범죄",
+    "치매",
+    "심리",
+    "반전"
+   ],
+   "description": "알츠하이머에 걸린 전직 연쇄살인범이 딸을 지키기 위해 사라져 가는 기억과 싸운다.",
+   "cover": "images/covers/069.jpg",
+   "publisher": "복복서가",
+   "isbn": "9791197021688"
+  },
+  {
+   "id": 70,
+   "title": "나의 라임 오렌지나무",
+   "author": "J. M. 바스콘셀로스",
+   "year": 1968,
+   "country": "브라질",
+   "genre": "소설",
+   "keywords": [
+    "아이",
+    "가족",
+    "상상력",
+    "가난",
+    "성장"
+   ],
+   "description": "가난한 집의 장난꾸러기 다섯 살 제제와 그의 친구 라임 오렌지나무 이야기.",
+   "cover": "images/covers/070.jpg",
+   "publisher": "동녘",
+   "isbn": "9788972976196"
+  },
+  {
+   "id": 71,
+   "title": "코스모스",
+   "author": "칼 세이건",
+   "year": 1980,
+   "country": "미국",
+   "genre": "과학",
+   "keywords": [
+    "우주",
+    "과학",
+    "생명",
+    "역사",
+    "인간"
+   ],
+   "description": "우주의 탄생에서 생명과 문명까지, 인간이 우주를 이해해 온 여정을 들려주는 교양 과학서.",
+   "cover": "images/covers/071.jpg",
+   "publisher": "사이언스북스",
+   "isbn": "9788983711892"
+  },
+  {
+   "id": 72,
+   "title": "이기적 유전자",
+   "author": "리처드 도킨스",
+   "year": 1976,
+   "country": "영국",
+   "genre": "과학",
+   "keywords": [
+    "진화",
+    "생명",
+    "유전자",
+    "과학",
+    "동물"
+   ],
+   "description": "생명체를 유전자의 '생존 기계'로 바라보며 진화를 새로운 시각으로 설명한 책.",
+   "cover": "images/covers/072.jpg",
+   "publisher": "을유문화사",
+   "isbn": "9788932473901"
+  },
+  {
+   "id": 73,
+   "title": "사피엔스",
+   "author": "유발 하라리",
+   "year": 2011,
+   "country": "이스라엘",
+   "genre": "인문",
+   "keywords": [
+    "역사",
+    "인간",
+    "문명",
+    "진화",
+    "행복"
+   ],
+   "description": "보잘것없던 호모 사피엔스가 어떻게 지구의 지배자가 되었는지 인류사 전체를 훑는다.",
+   "cover": "images/covers/073.jpg",
+   "publisher": "김영사",
+   "isbn": "9788934972464"
+  },
+  {
+   "id": 74,
+   "title": "총, 균, 쇠",
+   "author": "재레드 다이아몬드",
+   "year": 1997,
+   "country": "미국",
+   "genre": "인문",
+   "keywords": [
+    "역사",
+    "문명",
+    "환경",
+    "전쟁",
+    "지리"
+   ],
+   "description": "왜 어떤 대륙의 문명이 다른 대륙을 정복하게 되었는지를 환경과 지리로 설명한다.",
+   "cover": "images/covers/074.jpg",
+   "publisher": "문학사상",
+   "isbn": "9788970127248"
+  },
+  {
+   "id": 75,
+   "title": "시간의 역사",
+   "author": "스티븐 호킹",
+   "year": 1988,
+   "country": "영국",
+   "genre": "과학",
+   "keywords": [
+    "우주",
+    "시간",
+    "과학",
+    "블랙홀",
+    "물리"
+   ],
+   "description": "빅뱅과 블랙홀, 시간의 본질을 일반 독자에게 풀어 설명한 물리학 교양서.",
+   "cover": "images/covers/075.jpg",
+   "publisher": "웅진지식하우스",
+   "isbn": "9788901101163"
+  },
+  {
+   "id": 76,
+   "title": "침묵의 봄",
+   "author": "레이첼 카슨",
+   "year": 1962,
+   "country": "미국",
+   "genre": "과학",
+   "keywords": [
+    "환경",
+    "자연",
+    "생명",
+    "과학",
+    "동물"
+   ],
+   "description": "살충제가 생태계에 남기는 피해를 고발해 현대 환경 운동의 출발점이 된 책.",
+   "cover": "images/covers/076.jpg",
+   "publisher": "에코리브르",
+   "isbn": "9788962630619"
+  },
+  {
+   "id": 77,
+   "title": "정의란 무엇인가",
+   "author": "마이클 샌델",
+   "year": 2009,
+   "country": "미국",
+   "genre": "인문",
+   "keywords": [
+    "정의",
+    "철학",
+    "선택",
+    "사회",
+    "도덕"
+   ],
+   "description": "트롤리 문제 같은 사례로 정의에 대한 여러 철학적 관점을 함께 따져 보는 책.",
+   "cover": "images/covers/077.jpg",
+   "publisher": "와이즈베리",
+   "isbn": "9788937834790"
+  },
+  {
+   "id": 78,
+   "title": "죽음의 수용소에서",
+   "author": "빅터 프랭클",
+   "year": 1946,
+   "country": "오스트리아",
+   "genre": "인문",
+   "keywords": [
+    "의미",
+    "심리",
+    "전쟁",
+    "희망",
+    "고통"
+   ],
+   "description": "강제수용소에서 살아남은 정신의학자가 극한 상황에서도 삶의 의미를 찾는 법을 이야기한다.",
+   "cover": "images/covers/078.jpg",
+   "publisher": "청아출판사",
+   "isbn": "9788936811549"
+  },
+  {
+   "id": 79,
+   "title": "미움받을 용기",
+   "author": "기시미 이치로, 고가 후미타케",
+   "year": 2013,
+   "country": "일본",
+   "genre": "자기계발",
+   "keywords": [
+    "심리",
+    "관계",
+    "행복",
+    "용기",
+    "철학"
+   ],
+   "description": "아들러 심리학을 철학자와 청년의 대화 형식으로 풀어낸 책.",
+   "cover": "images/covers/079.jpg",
+   "publisher": "인플루엔셜",
+   "isbn": "9788996991342"
+  },
+  {
+   "id": 80,
+   "title": "사랑의 기술",
+   "author": "에리히 프롬",
+   "year": 1956,
+   "country": "독일",
+   "genre": "인문",
+   "keywords": [
+    "사랑",
+    "관계",
+    "철학",
+    "심리",
+    "마음"
+   ],
+   "description": "사랑은 빠지는 것이 아니라 배우고 연습해야 하는 기술이라고 말하는 고전.",
+   "cover": "images/covers/080.jpg",
+   "publisher": "문예출판사",
+   "isbn": "9788931011623"
+  },
+  {
+   "id": 81,
+   "title": "월든",
+   "author": "헨리 데이비드 소로",
+   "year": 1854,
+   "country": "미국",
+   "genre": "에세이",
+   "keywords": [
+    "자연",
+    "고독",
+    "자유",
+    "단순한 삶",
+    "숲"
+   ],
+   "description": "월든 호숫가 오두막에서 2년 넘게 홀로 지내며 기록한 소박한 삶에 대한 생각.",
+   "cover": "images/covers/081.jpg",
+   "publisher": "민음사",
+   "isbn": "9788937463952"
+  },
+  {
+   "id": 82,
+   "title": "인간관계론",
+   "author": "데일 카네기",
+   "year": 1936,
+   "country": "미국",
+   "genre": "자기계발",
+   "keywords": [
+    "관계",
+    "대화",
+    "일",
+    "설득",
+    "마음"
+   ],
+   "description": "사람의 마음을 얻고 좋은 관계를 맺는 원칙들을 사례로 정리한 고전적 자기계발서.",
+   "cover": "images/covers/082.jpg",
+   "publisher": "현대지성",
+   "isbn": "9791187142560"
+  },
+  {
+   "id": 83,
+   "title": "아주 작은 습관의 힘",
+   "author": "제임스 클리어",
+   "year": 2018,
+   "country": "미국",
+   "genre": "자기계발",
+   "keywords": [
+    "습관",
+    "성장",
+    "일상",
+    "변화",
+    "심리"
+   ],
+   "description": "1%의 작은 변화가 쌓여 큰 결과를 만든다는 습관 형성의 원리와 방법.",
+   "publisher": "비즈니스북스",
+   "isbn": "9791162540640",
+   "cover": "images/covers/083.jpg"
+  },
+  {
+   "id": 84,
+   "title": "넛지",
+   "author": "리처드 탈러, 캐스 선스타인",
+   "year": 2008,
+   "country": "미국",
+   "genre": "인문",
+   "keywords": [
+    "선택",
+    "심리",
+    "경제",
+    "사회",
+    "행동"
+   ],
+   "description": "사람들의 선택을 강요하지 않고 부드럽게 이끄는 '넛지'의 힘을 다룬 행동경제학서.",
+   "cover": "images/covers/084.jpg",
+   "publisher": "리더스북",
+   "isbn": "9788901227542"
+  },
+  {
+   "id": 85,
+   "title": "생각에 관한 생각",
+   "author": "대니얼 카너먼",
+   "year": 2011,
+   "country": "미국",
+   "genre": "인문",
+   "keywords": [
+    "심리",
+    "선택",
+    "경제",
+    "생각",
+    "편향"
+   ],
+   "description": "빠른 직관과 느린 이성, 두 사고 시스템으로 인간의 판단과 착각을 설명한다.",
+   "cover": "images/covers/085.jpg",
+   "publisher": "김영사",
+   "isbn": "9788934981213"
+  },
+  {
+   "id": 86,
+   "title": "팩트풀니스",
+   "author": "한스 로슬링",
+   "year": 2018,
+   "country": "스웨덴",
+   "genre": "인문",
+   "keywords": [
+    "데이터",
+    "세계",
+    "편향",
+    "생각",
+    "사회"
+   ],
+   "description": "세상이 생각보다 나아지고 있음을 데이터로 보여주며 우리의 오해를 바로잡는 책.",
+   "cover": "images/covers/086.jpg",
+   "publisher": "김영사",
+   "isbn": "9788934985068"
+  },
+  {
+   "id": 87,
+   "title": "물고기는 존재하지 않는다",
+   "author": "룰루 밀러",
+   "year": 2020,
+   "country": "미국",
+   "genre": "에세이",
+   "keywords": [
+    "과학",
+    "상실",
+    "질서",
+    "의미",
+    "자연"
+   ],
+   "description": "혼돈에 질서를 세우려 한 분류학자의 삶을 따라가며 상실을 견디는 법을 묻는 논픽션.",
+   "cover": "images/covers/087.jpg",
+   "publisher": "곰출판",
+   "isbn": "9791189327156"
+  },
+  {
+   "id": 88,
+   "title": "공정하다는 착각",
+   "author": "마이클 샌델",
+   "year": 2020,
+   "country": "미국",
+   "genre": "인문",
+   "keywords": [
+    "정의",
+    "능력주의",
+    "사회",
+    "계급",
+    "교육"
+   ],
+   "description": "능력에 따른 보상이라는 믿음이 어떻게 불평등과 분열을 낳는지 짚는다.",
+   "cover": "images/covers/088.jpg",
+   "publisher": "와이즈베리",
+   "isbn": "9791164136452"
+  },
+  {
+   "id": 89,
+   "title": "아버지의 해방일지",
+   "author": "정지아",
+   "year": 2022,
+   "country": "한국",
+   "genre": "소설",
+   "keywords": [
+    "가족",
+    "아버지",
+    "역사",
+    "장례",
+    "유머"
+   ],
+   "description": "빨치산이었던 아버지의 장례식장에 사흘간 찾아온 조문객들을 통해 아버지의 삶을 다시 보게 된다.",
+   "cover": "images/covers/089.jpg",
+   "publisher": "창비",
+   "isbn": "9788936438838"
+  },
+  {
+   "id": 90,
+   "title": "파친코",
+   "author": "이민진",
+   "year": 2017,
+   "country": "미국",
+   "genre": "소설",
+   "keywords": [
+    "이민",
+    "가족",
+    "역사",
+    "일본",
+    "차별"
+   ],
+   "description": "일제강점기 부산 영도에서 일본으로 건너간 선자와 그 가족 4대의 이야기.",
+   "cover": "images/covers/090.jpg",
+   "publisher": "인플루엔셜",
+   "isbn": "9791168340510"
+  },
+  {
+   "id": 91,
+   "title": "나는 나로 살기로 했다",
+   "author": "김수현",
+   "year": 2016,
+   "country": "한국",
+   "genre": "에세이",
+   "keywords": [
+    "위로",
+    "자존감",
+    "마음",
+    "관계",
+    "일상"
+   ],
+   "description": "남의 기준에 휘둘리지 않고 나답게 살기 위한 태도를 담은 에세이.",
+   "cover": "images/covers/091.jpg",
+   "publisher": "마음의숲",
+   "isbn": "9791187119845"
+  },
+  {
+   "id": 92,
+   "title": "죽고 싶지만 떡볶이는 먹고 싶어",
+   "author": "백세희",
+   "year": 2018,
+   "country": "한국",
+   "genre": "에세이",
+   "keywords": [
+    "마음",
+    "우울",
+    "치유",
+    "상담",
+    "일상"
+   ],
+   "description": "가벼운 우울을 겪는 저자가 정신과 상담 내용을 솔직하게 기록한 에세이.",
+   "cover": "images/covers/092.jpg",
+   "publisher": "흔",
+   "isbn": "9791196394509"
+  },
+  {
+   "id": 93,
+   "title": "언어의 온도",
+   "author": "이기주",
+   "year": 2016,
+   "country": "한국",
+   "genre": "에세이",
+   "keywords": [
+    "말",
+    "위로",
+    "일상",
+    "관계",
+    "마음"
+   ],
+   "description": "일상에서 마주친 말과 글의 온도를 섬세하게 기록한 산문집.",
+   "cover": "images/covers/093.jpg",
+   "publisher": "말글터",
+   "isbn": "9791195522125"
+  },
+  {
+   "id": 94,
+   "title": "순례 주택",
+   "author": "유은실",
+   "year": 2021,
+   "country": "한국",
+   "genre": "청소년",
+   "keywords": [
+    "가족",
+    "어른",
+    "성장",
+    "집",
+    "관계"
+   ],
+   "description": "순례 씨가 주인인 빌라 '순례 주택'을 배경으로, 진짜 어른이란 무엇인지 묻는 청소년 소설.",
+   "cover": "images/covers/094.jpg",
+   "publisher": "비룡소",
+   "isbn": "9788949123493"
+  },
+  {
+   "id": 95,
+   "title": "긴긴밤",
+   "author": "루리",
+   "year": 2021,
+   "country": "한국",
+   "genre": "동화",
+   "keywords": [
+    "동물",
+    "우정",
+    "여행",
+    "바다",
+    "상실"
+   ],
+   "description": "세상의 마지막 흰바위코뿔소 노든과 어린 펭귄이 바다를 찾아 함께 걷는 이야기.",
+   "cover": "images/covers/095.jpg",
+   "publisher": "문학동네",
+   "isbn": "9788954677158"
+  },
+  {
+   "id": 96,
+   "title": "시선으로부터,",
+   "author": "정세랑",
+   "year": 2020,
+   "country": "한국",
+   "genre": "소설",
+   "keywords": [
+    "가족",
+    "여성",
+    "여행",
+    "기억",
+    "하와이"
+   ],
+   "description": "할머니 심시선의 10주기를 맞아 가족들이 하와이에서 특별한 제사를 준비한다.",
+   "cover": "images/covers/096.jpg",
+   "publisher": "문학동네",
+   "isbn": "9788954672214"
+  },
+  {
+   "id": 97,
+   "title": "보건교사 안은영",
+   "author": "정세랑",
+   "year": 2015,
+   "country": "한국",
+   "genre": "판타지",
+   "keywords": [
+    "학교",
+    "판타지",
+    "유머",
+    "청춘",
+    "영웅"
+   ],
+   "description": "남들 눈에 보이지 않는 것들을 볼 수 있는 보건교사 안은영이 학교의 기묘한 일들을 해결한다.",
+   "cover": "images/covers/097.jpg",
+   "publisher": "민음사",
+   "isbn": "9788937473098"
+  },
+  {
+   "id": 98,
+   "title": "7년의 밤",
+   "author": "정유정",
+   "year": 2011,
+   "country": "한국",
+   "genre": "미스터리",
+   "keywords": [
+    "범죄",
+    "가족",
+    "복수",
+    "운명",
+    "아버지"
+   ],
+   "description": "한밤의 사고 하나로 엇갈린 두 아버지와 아들의 7년에 걸친 이야기.",
+   "cover": "images/covers/098.jpg",
+   "publisher": "은행나무",
+   "isbn": "9788956604992"
+  },
+  {
+   "id": 99,
+   "title": "종의 기원",
+   "author": "찰스 다윈",
+   "year": 1859,
+   "country": "영국",
+   "genre": "과학",
+   "keywords": [
+    "진화",
+    "생명",
+    "자연",
+    "과학",
+    "동물"
+   ],
+   "description": "자연선택을 통한 진화를 제안해 생물학의 흐름을 바꾼 책.",
+   "cover": "images/covers/099.jpg",
+   "publisher": "사이언스북스",
+   "isbn": "9791189198862"
+  },
+  {
+   "id": 100,
+   "title": "모비 딕",
+   "author": "허먼 멜빌",
+   "year": 1851,
+   "country": "미국",
+   "genre": "고전",
+   "keywords": [
+    "바다",
+    "고래",
+    "집착",
+    "복수",
+    "모험"
+   ],
+   "description": "흰 고래 모비 딕에게 다리를 잃은 에이해브 선장의 집요한 추격.",
+   "cover": "images/covers/100.jpg",
+   "publisher": "문학동네",
+   "isbn": "9788954657235"
+  },
+  {
+   "id": 101,
+   "title": "하얼빈",
+   "author": "김훈",
+   "year": 2022,
+   "country": "한국",
+   "genre": "소설",
+   "keywords": [
+    "역사",
+    "독립",
+    "청춘",
+    "결단",
+    "기차"
+   ],
+   "description": "1909년 하얼빈 역으로 향하기까지, 청년 안중근의 짧고 뜨거운 날들을 그린 소설.",
+   "cover": "images/covers/101.jpg",
+   "publisher": "문학동네",
+   "isbn": "9788954699914"
+  },
+  {
+   "id": 102,
+   "title": "칼의 노래",
+   "author": "김훈",
+   "year": 2001,
+   "country": "한국",
+   "genre": "소설",
+   "keywords": [
+    "역사",
+    "전쟁",
+    "고독",
+    "바다",
+    "죽음"
+   ],
+   "description": "임진왜란의 한가운데에서 이순신의 내면을 1인칭으로 따라가는 소설.",
+   "cover": "images/covers/102.jpg",
+   "publisher": "문학동네",
+   "isbn": "9788954617246"
+  },
+  {
+   "id": 103,
+   "title": "남한산성",
+   "author": "김훈",
+   "year": 2007,
+   "country": "한국",
+   "genre": "소설",
+   "keywords": [
+    "역사",
+    "전쟁",
+    "선택",
+    "겨울",
+    "권력"
+   ],
+   "description": "병자호란 때 남한산성에 갇힌 47일 동안, 화친과 항전 사이에서 흔들리는 조정의 이야기.",
+   "cover": "images/covers/103.jpg",
+   "publisher": "학고재",
+   "isbn": "9788956253534"
+  },
+  {
+   "id": 104,
+   "title": "무진기행",
+   "author": "김승옥",
+   "year": 1964,
+   "country": "한국",
+   "genre": "소설",
+   "keywords": [
+    "안개",
+    "고독",
+    "청춘",
+    "도시",
+    "기억"
+   ],
+   "description": "안개가 자욱한 고향 무진으로 잠시 내려간 주인공이 보낸 며칠의 권태와 일탈.",
+   "cover": "images/covers/104.jpg",
+   "publisher": "민음사",
+   "isbn": "9788937461491"
+  },
+  {
+   "id": 105,
+   "title": "운수 좋은 날",
+   "author": "현진건",
+   "year": 1924,
+   "country": "한국",
+   "genre": "고전",
+   "keywords": [
+    "가난",
+    "가족",
+    "죽음",
+    "도시",
+    "반전"
+   ],
+   "description": "유난히 벌이가 좋았던 어느 비 오는 날, 인력거꾼 김 첨지의 하루.",
+   "cover": "images/covers/105.jpg",
+   "publisher": "문학과지성사",
+   "isbn": "9788932018386"
+  },
+  {
+   "id": 106,
+   "title": "메밀꽃 필 무렵",
+   "author": "이효석",
+   "year": 1936,
+   "country": "한국",
+   "genre": "고전",
+   "keywords": [
+    "여행",
+    "사랑",
+    "자연",
+    "기억",
+    "운명"
+   ],
+   "description": "달밤에 메밀꽃이 핀 산길을 걷는 장돌뱅이 허 생원과 동이의 이야기.",
+   "cover": "images/covers/106.jpg",
+   "publisher": "문학과지성사",
+   "isbn": "9788932018225"
+  },
+  {
+   "id": 107,
+   "title": "소나기",
+   "author": "황순원",
+   "year": 1953,
+   "country": "한국",
+   "genre": "고전",
+   "keywords": [
+    "첫사랑",
+    "소년",
+    "자연",
+    "죽음",
+    "그리움"
+   ],
+   "description": "시골 소년과 서울에서 온 소녀가 개울가에서 만나 나누는 짧은 첫사랑.",
+   "cover": "images/covers/107.jpg",
+   "publisher": "다림",
+   "isbn": "9788987721118"
+  },
+  {
+   "id": 108,
+   "title": "광장",
+   "author": "최인훈",
+   "year": 1960,
+   "country": "한국",
+   "genre": "소설",
+   "keywords": [
+    "이념",
+    "분단",
+    "자유",
+    "선택",
+    "사랑"
+   ],
+   "description": "남과 북 어디에서도 자신의 자리를 찾지 못한 청년 이명준의 선택.",
+   "cover": "images/covers/108.jpg",
+   "publisher": "문학과지성사",
+   "isbn": "9788932027098"
+  },
+  {
+   "id": 109,
+   "title": "원미동 사람들",
+   "author": "양귀자",
+   "year": 1987,
+   "country": "한국",
+   "genre": "소설",
+   "keywords": [
+    "도시",
+    "이웃",
+    "일상",
+    "가난",
+    "관계"
+   ],
+   "description": "부천 원미동에 모여 사는 평범한 이웃들의 삶을 그린 연작 소설.",
+   "cover": "images/covers/109.jpg",
+   "publisher": "쓰다",
+   "isbn": "9788998441005"
+  },
+  {
+   "id": 110,
+   "title": "모순",
+   "author": "양귀자",
+   "year": 1998,
+   "country": "한국",
+   "genre": "소설",
+   "keywords": [
+    "선택",
+    "사랑",
+    "가족",
+    "결혼",
+    "삶"
+   ],
+   "description": "스물다섯 살 안진진이 서로 다른 삶을 사는 쌍둥이 엄마와 이모를 보며 자기 삶을 골라 가는 이야기.",
+   "cover": "images/covers/110.jpg",
+   "publisher": "쓰다",
+   "isbn": "9788998441012"
+  },
+  {
+   "id": 111,
+   "title": "그 많던 싱아는 누가 다 먹었을까",
+   "author": "박완서",
+   "year": 1992,
+   "country": "한국",
+   "genre": "소설",
+   "keywords": [
+    "성장",
+    "전쟁",
+    "기억",
+    "가족",
+    "서울"
+   ],
+   "description": "개성 근처 박적골에서 보낸 유년과 서울살이, 전쟁을 겪은 작가의 자전적 소설.",
+   "cover": "images/covers/111.jpg",
+   "publisher": "웅진지식하우스",
+   "isbn": "9788901248202"
+  },
+  {
+   "id": 112,
+   "title": "쇼코의 미소",
+   "author": "최은영",
+   "year": 2016,
+   "country": "한국",
+   "genre": "소설",
+   "keywords": [
+    "우정",
+    "관계",
+    "상실",
+    "여성",
+    "그리움"
+   ],
+   "description": "관계의 미묘한 결을 섬세하게 그린 최은영의 첫 소설집.",
+   "cover": "images/covers/112.jpg",
+   "publisher": "문학동네",
+   "isbn": "9788954641630"
+  },
+  {
+   "id": 113,
+   "title": "밝은 밤",
+   "author": "최은영",
+   "year": 2021,
+   "country": "한국",
+   "genre": "소설",
+   "keywords": [
+    "여성",
+    "가족",
+    "역사",
+    "치유",
+    "할머니"
+   ],
+   "description": "희령으로 내려간 지연이 할머니를 통해 증조모부터 이어지는 여성들의 이야기를 듣게 된다.",
+   "cover": "images/covers/113.jpg",
+   "publisher": "문학동네",
+   "isbn": "9788954681179"
+  },
+  {
+   "id": 114,
+   "title": "대도시의 사랑법",
+   "author": "박상영",
+   "year": 2019,
+   "country": "한국",
+   "genre": "소설",
+   "keywords": [
+    "사랑",
+    "청춘",
+    "도시",
+    "우정",
+    "정체성"
+   ],
+   "description": "서울에서 사랑하고 헤어지며 살아가는 청춘의 이야기를 담은 연작 소설집.",
+   "cover": "images/covers/114.jpg",
+   "publisher": "창비",
+   "isbn": "9788936437978"
+  },
+  {
+   "id": 115,
+   "title": "페인트",
+   "author": "이희영",
+   "year": 2019,
+   "country": "한국",
+   "genre": "청소년",
+   "keywords": [
+    "가족",
+    "부모",
+    "선택",
+    "미래",
+    "성장"
+   ],
+   "description": "아이가 직접 부모를 면접해 고르는 미래 사회, 열일곱 살 제누의 이야기.",
+   "cover": "images/covers/115.jpg",
+   "publisher": "창비",
+   "isbn": "9788936456894"
+  },
+  {
+   "id": 116,
+   "title": "완득이",
+   "author": "김려령",
+   "year": 2008,
+   "country": "한국",
+   "genre": "청소년",
+   "keywords": [
+    "성장",
+    "가족",
+    "학교",
+    "다문화",
+    "유머"
+   ],
+   "description": "담임 '똥주'와 엮이며 조금씩 세상으로 나아가는 고등학생 완득이의 이야기.",
+   "cover": "images/covers/116.jpg",
+   "publisher": "창비",
+   "isbn": "9788936456085"
+  },
+  {
+   "id": 117,
+   "title": "위저드 베이커리",
+   "author": "구병모",
+   "year": 2009,
+   "country": "한국",
+   "genre": "판타지",
+   "keywords": [
+    "마법",
+    "빵",
+    "가족",
+    "상처",
+    "청소년"
+   ],
+   "description": "집을 뛰쳐나온 소년이 숨어든 빵집은 마법이 깃든 빵을 파는 곳이었다.",
+   "cover": "images/covers/117.jpg",
+   "publisher": "창비",
+   "isbn": "9788936434618"
+  },
+  {
+   "id": 118,
+   "title": "파과",
+   "author": "구병모",
+   "year": 2013,
+   "country": "한국",
+   "genre": "소설",
+   "keywords": [
+    "노년",
+    "킬러",
+    "고독",
+    "몸",
+    "시간"
+   ],
+   "description": "예순이 넘은 여성 킬러 조각이 서서히 무너져 가는 몸으로 마지막 일을 맞는 이야기.",
+   "cover": "images/covers/118.jpg",
+   "publisher": "위즈덤하우스",
+   "isbn": "9791162203620"
+  },
+  {
+   "id": 119,
+   "title": "홍학의 자리",
+   "author": "정해연",
+   "year": 2021,
+   "country": "한국",
+   "genre": "미스터리",
+   "keywords": [
+    "추리",
+    "범죄",
+    "학교",
+    "반전",
+    "비밀"
+   ],
+   "description": "작은 마을의 고등학교에서 한 학생의 죽음을 둘러싸고 벌어지는 반전 미스터리.",
+   "cover": "images/covers/119.jpg",
+   "publisher": "엘릭시르",
+   "isbn": "9788954681155"
+  },
+  {
+   "id": 120,
+   "title": "내 이름은 빨강",
+   "author": "오르한 파묵",
+   "year": 1998,
+   "country": "튀르키예",
+   "genre": "미스터리",
+   "keywords": [
+    "예술",
+    "추리",
+    "종교",
+    "역사",
+    "사랑"
+   ],
+   "description": "16세기 이스탄불, 세밀화가들 사이에서 벌어진 살인을 여러 화자의 목소리로 풀어 가는 소설.",
+   "cover": "images/covers/120.jpg",
+   "publisher": "민음사",
+   "isbn": "9788937479793"
+  },
+  {
+   "id": 121,
+   "title": "위대한 유산",
+   "author": "찰스 디킨스",
+   "year": 1861,
+   "country": "영국",
+   "genre": "고전",
+   "keywords": [
+    "성장",
+    "계급",
+    "돈",
+    "사랑",
+    "운명"
+   ],
+   "description": "가난한 소년 핍이 정체 모를 후원자의 유산으로 신사가 되어 가며 겪는 성장 이야기.",
+   "cover": "images/covers/121.jpg",
+   "publisher": "민음사",
+   "isbn": "9788937462122"
+  },
+  {
+   "id": 122,
+   "title": "크리스마스 캐럴",
+   "author": "찰스 디킨스",
+   "year": 1843,
+   "country": "영국",
+   "genre": "고전",
+   "keywords": [
+    "돈",
+    "구원",
+    "겨울",
+    "유령",
+    "변화"
+   ],
+   "description": "구두쇠 스크루지가 크리스마스이브에 세 유령을 만나 달라지는 이야기.",
+   "cover": "images/covers/122.jpg",
+   "publisher": "민음사",
+   "isbn": "9788937464577"
+  },
+  {
+   "id": 123,
+   "title": "레 미제라블",
+   "author": "빅토르 위고",
+   "year": 1862,
+   "country": "프랑스",
+   "genre": "고전",
+   "keywords": [
+    "정의",
+    "구원",
+    "혁명",
+    "사랑",
+    "가난"
+   ],
+   "description": "빵 한 조각을 훔쳐 감옥에 갔던 장 발장이 새로운 삶을 살아가며 겪는 긴 여정.",
+   "cover": "images/covers/123.jpg",
+   "publisher": "비룡소",
+   "isbn": "9788949141121"
+  },
+  {
+   "id": 124,
+   "title": "몬테크리스토 백작",
+   "author": "알렉상드르 뒤마",
+   "year": 1844,
+   "country": "프랑스",
+   "genre": "고전",
+   "keywords": [
+    "복수",
+    "모험",
+    "감옥",
+    "보물",
+    "정의"
+   ],
+   "description": "억울하게 감옥에 갇혔던 에드몽 당테스가 탈출한 뒤 백작이 되어 복수를 계획한다.",
+   "cover": "images/covers/124.jpg",
+   "publisher": "비룡소",
+   "isbn": "9788949141336"
+  },
+  {
+   "id": 125,
+   "title": "돈키호테",
+   "author": "미겔 데 세르반테스",
+   "year": 1605,
+   "country": "스페인",
+   "genre": "고전",
+   "keywords": [
+    "모험",
+    "광기",
+    "여행",
+    "유머",
+    "꿈"
+   ],
+   "description": "기사 이야기에 빠진 시골 귀족이 스스로 기사가 되어 종자 산초와 함께 길을 떠난다.",
+   "cover": "images/covers/125.jpg",
+   "publisher": "열린책들",
+   "isbn": "9788932916804"
+  },
+  {
+   "id": 126,
+   "title": "햄릿",
+   "author": "윌리엄 셰익스피어",
+   "year": 1601,
+   "country": "영국",
+   "genre": "고전",
+   "keywords": [
+    "복수",
+    "광기",
+    "죽음",
+    "가족",
+    "권력"
+   ],
+   "description": "아버지의 죽음에 얽힌 비밀을 알게 된 덴마크 왕자 햄릿의 고뇌와 복수.",
+   "cover": "images/covers/126.jpg",
+   "publisher": "민음사",
+   "isbn": "9788937460036"
+  },
+  {
+   "id": 127,
+   "title": "로미오와 줄리엣",
+   "author": "윌리엄 셰익스피어",
+   "year": 1597,
+   "country": "영국",
+   "genre": "고전",
+   "keywords": [
+    "사랑",
+    "가족",
+    "운명",
+    "청춘",
+    "죽음"
+   ],
+   "description": "원수 집안의 두 젊은이가 사랑에 빠지며 벌어지는 비극.",
+   "cover": "images/covers/127.jpg",
+   "publisher": "위즈덤하우스",
+   "isbn": "9791175911444"
+  },
+  {
+   "id": 128,
+   "title": "파우스트",
+   "author": "요한 볼프강 폰 괴테",
+   "year": 1808,
+   "country": "독일",
+   "genre": "고전",
+   "keywords": [
+    "욕망",
+    "구원",
+    "악마",
+    "지식",
+    "사랑"
+   ],
+   "description": "모든 학문을 탐구한 학자 파우스트가 악마 메피스토펠레스와 계약을 맺는다.",
+   "cover": "images/covers/128.jpg",
+   "publisher": "을유문화사",
+   "isbn": "9788932404363"
+  },
+  {
+   "id": 129,
+   "title": "젊은 베르테르의 슬픔",
+   "author": "요한 볼프강 폰 괴테",
+   "year": 1774,
+   "country": "독일",
+   "genre": "고전",
+   "keywords": [
+    "사랑",
+    "청춘",
+    "편지",
+    "고독",
+    "죽음"
+   ],
+   "description": "약혼자가 있는 로테를 사랑하게 된 청년 베르테르의 편지.",
+   "cover": "images/covers/129.jpg",
+   "publisher": "민음사",
+   "isbn": "9788937460258"
+  },
+  {
+   "id": 130,
+   "title": "수레바퀴 아래서",
+   "author": "헤르만 헤세",
+   "year": 1906,
+   "country": "독일",
+   "genre": "고전",
+   "keywords": [
+    "학교",
+    "성장",
+    "청춘",
+    "압박",
+    "자연"
+   ],
+   "description": "촉망받던 소년 한스가 엄격한 신학교 생활 속에서 점점 지쳐 가는 이야기.",
+   "cover": "images/covers/130.jpg",
+   "publisher": "민음사",
+   "isbn": "9788937460500"
+  },
+  {
+   "id": 131,
+   "title": "싯다르타",
+   "author": "헤르만 헤세",
+   "year": 1922,
+   "country": "독일",
+   "genre": "고전",
+   "keywords": [
+    "깨달음",
+    "여행",
+    "종교",
+    "강",
+    "자아"
+   ],
+   "description": "깨달음을 찾아 집을 떠난 청년 싯다르타가 여러 삶을 거치며 스스로 길을 찾는다.",
+   "cover": "images/covers/131.jpg",
+   "publisher": "민음사",
+   "isbn": "9788937460586"
+  },
+  {
+   "id": 132,
+   "title": "분노의 포도",
+   "author": "존 스타인벡",
+   "year": 1939,
+   "country": "미국",
+   "genre": "고전",
+   "keywords": [
+    "가난",
+    "가족",
+    "노동",
+    "여행",
+    "연대"
+   ],
+   "description": "대공황기 모래 폭풍에 땅을 잃은 조드 일가가 캘리포니아로 떠나는 여정.",
+   "cover": "images/covers/132.jpg",
+   "publisher": "민음사",
+   "isbn": "9788937461743"
+  },
+  {
+   "id": 133,
+   "title": "생쥐와 인간",
+   "author": "존 스타인벡",
+   "year": 1937,
+   "country": "미국",
+   "genre": "고전",
+   "keywords": [
+    "우정",
+    "꿈",
+    "노동",
+    "고독",
+    "비극"
+   ],
+   "description": "떠돌이 일꾼 조지와 레니가 함께 작은 농장을 갖는 꿈을 꾸는 이야기.",
+   "cover": "images/covers/133.jpg",
+   "publisher": "비룡소",
+   "isbn": "9788949120874"
+  },
+  {
+   "id": 134,
+   "title": "허클베리 핀의 모험",
+   "author": "마크 트웨인",
+   "year": 1884,
+   "country": "미국",
+   "genre": "고전",
+   "keywords": [
+    "모험",
+    "우정",
+    "강",
+    "자유",
+    "성장"
+   ],
+   "description": "집을 나온 소년 헉과 도망친 노예 짐이 미시시피강을 따라 뗏목 여행을 한다.",
+   "cover": "images/covers/134.jpg",
+   "publisher": "민음사",
+   "isbn": "9788937460067"
+  },
+  {
+   "id": 135,
+   "title": "톰 소여의 모험",
+   "author": "마크 트웨인",
+   "year": 1876,
+   "country": "미국",
+   "genre": "고전",
+   "keywords": [
+    "모험",
+    "아이",
+    "우정",
+    "장난",
+    "보물"
+   ],
+   "description": "장난꾸러기 톰 소여가 친구들과 미시시피강 가 마을에서 벌이는 모험.",
+   "cover": "images/covers/135.jpg",
+   "publisher": "민음사",
+   "isbn": "9788937462030"
+  },
+  {
+   "id": 136,
+   "title": "보물섬",
+   "author": "로버트 루이스 스티븐슨",
+   "year": 1883,
+   "country": "영국",
+   "genre": "고전",
+   "keywords": [
+    "모험",
+    "바다",
+    "보물",
+    "해적",
+    "성장"
+   ],
+   "description": "보물 지도를 손에 넣은 소년 짐이 해적들과 함께 보물섬으로 향한다.",
+   "cover": "images/covers/136.jpg",
+   "publisher": "펭귄클래식코리아",
+   "isbn": "9788901215778"
+  },
+  {
+   "id": 137,
+   "title": "지킬 박사와 하이드 씨",
+   "author": "로버트 루이스 스티븐슨",
+   "year": 1886,
+   "country": "영국",
+   "genre": "고전",
+   "keywords": [
+    "이중성",
+    "과학",
+    "범죄",
+    "런던",
+    "정체성"
+   ],
+   "description": "점잖은 지킬 박사와 잔혹한 하이드 씨 사이의 기묘한 관계를 파헤친다.",
+   "cover": "images/covers/137.jpg",
+   "publisher": "비룡소",
+   "isbn": "9788949141060"
+  },
+  {
+   "id": 138,
+   "title": "드라큘라",
+   "author": "브램 스토커",
+   "year": 1897,
+   "country": "아일랜드",
+   "genre": "고전",
+   "keywords": [
+    "공포",
+    "흡혈귀",
+    "모험",
+    "편지",
+    "어둠"
+   ],
+   "description": "드라큘라 백작이 영국으로 건너오며 벌어지는 일을 편지와 일기로 엮은 소설.",
+   "cover": "images/covers/138.jpg",
+   "publisher": "열린책들",
+   "isbn": "9788932925844"
+  },
+  {
+   "id": 139,
+   "title": "도리언 그레이의 초상",
+   "author": "오스카 와일드",
+   "year": 1890,
+   "country": "아일랜드",
+   "genre": "고전",
+   "keywords": [
+    "아름다움",
+    "욕망",
+    "예술",
+    "타락",
+    "초상화"
+   ],
+   "description": "젊음을 잃지 않는 대신 초상화가 대신 늙어 가는 청년 도리언 그레이.",
+   "cover": "images/covers/139.jpg",
+   "publisher": "열린책들",
+   "isbn": "9788932924014"
+  },
+  {
+   "id": 140,
+   "title": "해저 2만 리",
+   "author": "쥘 베른",
+   "year": 1870,
+   "country": "프랑스",
+   "genre": "고전",
+   "keywords": [
+    "바다",
+    "모험",
+    "과학",
+    "잠수함",
+    "탐험"
+   ],
+   "description": "네모 선장의 잠수함 노틸러스호를 타고 떠나는 바닷속 탐험.",
+   "cover": "images/covers/140.jpg",
+   "publisher": "웅진지식하우스",
+   "isbn": "9788901298450"
+  },
+  {
+   "id": 141,
+   "title": "80일간의 세계 일주",
+   "author": "쥘 베른",
+   "year": 1872,
+   "country": "프랑스",
+   "genre": "고전",
+   "keywords": [
+    "여행",
+    "모험",
+    "시간",
+    "내기",
+    "세계"
+   ],
+   "description": "80일 안에 세계를 돌 수 있다는 내기를 건 필리어스 포그의 여행.",
+   "cover": "images/covers/141.jpg",
+   "publisher": "열린책들",
+   "isbn": "9788932923994"
+  },
+  {
+   "id": 142,
+   "title": "피터 팬",
+   "author": "J. M. 배리",
+   "year": 1911,
+   "country": "영국",
+   "genre": "동화",
+   "keywords": [
+    "상상력",
+    "아이",
+    "모험",
+    "어른",
+    "하늘"
+   ],
+   "description": "어른이 되지 않는 소년 피터 팬과 웬디 남매가 네버랜드로 날아간다.",
+   "cover": "images/covers/142.jpg",
+   "publisher": "비룡소",
+   "isbn": "9788949140773"
+  },
+  {
+   "id": 143,
+   "title": "오즈의 마법사",
+   "author": "L. 프랭크 바움",
+   "year": 1900,
+   "country": "미국",
+   "genre": "동화",
+   "keywords": [
+    "모험",
+    "마법",
+    "우정",
+    "집",
+    "용기"
+   ],
+   "description": "회오리바람에 실려 간 도로시가 집으로 돌아가기 위해 오즈의 마법사를 찾아 나선다.",
+   "cover": "images/covers/143.jpg",
+   "publisher": "비룡소",
+   "isbn": "9788949141022"
+  },
+  {
+   "id": 144,
+   "title": "정글북",
+   "author": "러디어드 키플링",
+   "year": 1894,
+   "country": "영국",
+   "genre": "동화",
+   "keywords": [
+    "동물",
+    "정글",
+    "성장",
+    "모험",
+    "자연"
+   ],
+   "description": "늑대 손에 자란 소년 모글리와 정글 동물들의 이야기.",
+   "cover": "images/covers/144.jpg",
+   "publisher": "비룡소",
+   "isbn": "9788949141190"
+  },
+  {
+   "id": 145,
+   "title": "마틸다",
+   "author": "로알드 달",
+   "year": 1988,
+   "country": "영국",
+   "genre": "동화",
+   "keywords": [
+    "책",
+    "아이",
+    "학교",
+    "유머",
+    "마법"
+   ],
+   "description": "책을 사랑하는 천재 소녀 마틸다가 무심한 부모와 무서운 교장에 맞선다.",
+   "cover": "images/covers/145.jpg",
+   "publisher": "시공주니어",
+   "isbn": "9788952787330"
+  },
+  {
+   "id": 146,
+   "title": "찰리와 초콜릿 공장",
+   "author": "로알드 달",
+   "year": 1964,
+   "country": "영국",
+   "genre": "동화",
+   "keywords": [
+    "상상력",
+    "가난",
+    "공장",
+    "유머",
+    "모험"
+   ],
+   "description": "황금 티켓을 얻은 가난한 소년 찰리가 윌리 웡카의 신비한 초콜릿 공장에 들어간다.",
+   "cover": "images/covers/146.jpg",
+   "publisher": "시공주니어",
+   "isbn": "9788952788719"
+  },
+  {
+   "id": 147,
+   "title": "갈매기의 꿈",
+   "author": "리처드 바크",
+   "year": 1970,
+   "country": "미국",
+   "genre": "소설",
+   "keywords": [
+    "자유",
+    "꿈",
+    "비행",
+    "자아",
+    "성장"
+   ],
+   "description": "먹이보다 나는 것 자체를 사랑한 갈매기 조나단의 이야기.",
+   "cover": "images/covers/147.jpg",
+   "publisher": "문예출판사",
+   "isbn": "9788931001129"
+  },
+  {
+   "id": 148,
+   "title": "꽃들에게 희망을",
+   "author": "트리나 폴러스",
+   "year": 1972,
+   "country": "미국",
+   "genre": "동화",
+   "keywords": [
+    "희망",
+    "변화",
+    "삶",
+    "나비",
+    "자아"
+   ],
+   "description": "남들을 따라 애벌레 기둥을 오르던 애벌레가 진짜 삶을 찾아 나비가 되는 이야기.",
+   "cover": "images/covers/148.jpg",
+   "publisher": "시공주니어",
+   "isbn": "9788952783509"
+  },
+  {
+   "id": 149,
+   "title": "아낌없이 주는 나무",
+   "author": "셸 실버스타인",
+   "year": 1964,
+   "country": "미국",
+   "genre": "동화",
+   "keywords": [
+    "사랑",
+    "나무",
+    "희생",
+    "성장",
+    "관계"
+   ],
+   "description": "한 소년에게 모든 것을 내어 주는 나무의 이야기.",
+   "cover": "images/covers/149.jpg",
+   "publisher": "시공주니어",
+   "isbn": "9788952783486"
+  },
+  {
+   "id": 150,
+   "title": "개미",
+   "author": "베르나르 베르베르",
+   "year": 1991,
+   "country": "프랑스",
+   "genre": "소설",
+   "keywords": [
+    "개미",
+    "과학",
+    "모험",
+    "문명",
+    "자연"
+   ],
+   "description": "인간과 개미, 두 세계를 오가며 펼쳐지는 베르베르의 첫 장편.",
+   "cover": "images/covers/150.jpg",
+   "publisher": "열린책들",
+   "isbn": "9788932903507"
+  },
+  {
+   "id": 151,
+   "title": "나무를 심은 사람",
+   "author": "장 지오노",
+   "year": 1953,
+   "country": "프랑스",
+   "genre": "동화",
+   "keywords": [
+    "자연",
+    "나무",
+    "희망",
+    "고독",
+    "환경"
+   ],
+   "description": "황무지에 묵묵히 나무를 심어 숲을 일군 양치기 엘제아르 부피에의 이야기.",
+   "cover": "images/covers/151.jpg",
+   "publisher": "민음사",
+   "isbn": "9788937482472"
+  },
+  {
+   "id": 152,
+   "title": "꾸뻬 씨의 행복 여행",
+   "author": "프랑수아 를로르",
+   "year": 2002,
+   "country": "프랑스",
+   "genre": "소설",
+   "keywords": [
+    "행복",
+    "여행",
+    "심리",
+    "위로",
+    "삶"
+   ],
+   "description": "정신과 의사 꾸뻬 씨가 행복의 비밀을 찾아 세계 여행을 떠난다.",
+   "cover": "images/covers/152.jpg",
+   "publisher": "오래된미래",
+   "isbn": "9788995501443"
+  },
+  {
+   "id": 153,
+   "title": "좀머 씨 이야기",
+   "author": "파트리크 쥐스킨트",
+   "year": 1991,
+   "country": "독일",
+   "genre": "소설",
+   "keywords": [
+    "고독",
+    "성장",
+    "기억",
+    "걷기",
+    "마을"
+   ],
+   "description": "하루 종일 마을을 걷기만 하는 좀머 씨를 지켜보던 소년의 회상.",
+   "cover": "images/covers/153.jpg",
+   "publisher": "열린책들",
+   "isbn": "9788932920221"
+  },
+  {
+   "id": 154,
+   "title": "오베라는 남자",
+   "author": "프레드릭 배크만",
+   "year": 2012,
+   "country": "스웨덴",
+   "genre": "소설",
+   "keywords": [
+    "이웃",
+    "상실",
+    "유머",
+    "노년",
+    "위로"
+   ],
+   "description": "아내를 잃은 까칠한 노인 오베가 새 이웃과 엮이며 달라지는 이야기.",
+   "cover": "images/covers/154.jpg",
+   "publisher": "다산책방",
+   "isbn": "9791130605210"
+  },
+  {
+   "id": 155,
+   "title": "1Q84",
+   "author": "무라카미 하루키",
+   "year": 2009,
+   "country": "일본",
+   "genre": "소설",
+   "keywords": [
+    "사랑",
+    "판타지",
+    "운명",
+    "도시",
+    "달"
+   ],
+   "description": "달이 두 개 뜬 1984년의 세계로 들어선 아오마메와 덴고의 이야기.",
+   "cover": "images/covers/155.jpg",
+   "publisher": "문학동네",
+   "isbn": "9788954608640"
+  },
+  {
+   "id": 156,
+   "title": "츠바키 문구점",
+   "author": "오가와 이토",
+   "year": 2016,
+   "country": "일본",
+   "genre": "소설",
+   "keywords": [
+    "편지",
+    "치유",
+    "일상",
+    "관계",
+    "가마쿠라"
+   ],
+   "description": "가마쿠라의 작은 문구점에서 편지를 대신 써 주는 대필가 하토코의 이야기.",
+   "cover": "images/covers/156.jpg",
+   "publisher": "위즈덤하우스",
+   "isbn": "9788959135172"
+  },
+  {
+   "id": 157,
+   "title": "백야행",
+   "author": "히가시노 게이고",
+   "year": 1999,
+   "country": "일본",
+   "genre": "미스터리",
+   "keywords": [
+    "범죄",
+    "운명",
+    "어둠",
+    "추리",
+    "비밀"
+   ],
+   "description": "한 전당포 주인의 살인 사건 이후 19년에 걸쳐 엇갈리는 두 남녀의 이야기.",
+   "cover": "images/covers/157.jpg",
+   "publisher": "재인",
+   "isbn": "9788990982612"
+  },
+  {
+   "id": 158,
+   "title": "고백",
+   "author": "미나토 가나에",
+   "year": 2008,
+   "country": "일본",
+   "genre": "미스터리",
+   "keywords": [
+    "복수",
+    "학교",
+    "범죄",
+    "심리",
+    "반전"
+   ],
+   "description": "딸을 잃은 중학교 교사가 종업식 날 교실에서 충격적인 고백을 시작한다.",
+   "cover": "images/covers/158.jpg",
+   "publisher": "비채",
+   "isbn": "9788992036962"
+  },
+  {
+   "id": 159,
+   "title": "편의점 인간",
+   "author": "무라타 사야카",
+   "year": 2016,
+   "country": "일본",
+   "genre": "소설",
+   "keywords": [
+    "일",
+    "정체성",
+    "편의점",
+    "사회",
+    "고독"
+   ],
+   "description": "18년째 편의점 아르바이트를 하는 후루쿠라 게이코가 '보통'을 강요받는 이야기.",
+   "cover": "images/covers/159.jpg",
+   "publisher": "살림",
+   "isbn": "9788952235268"
+  },
+  {
+   "id": 160,
+   "title": "너의 췌장을 먹고 싶어",
+   "author": "스미노 요루",
+   "year": 2015,
+   "country": "일본",
+   "genre": "소설",
+   "keywords": [
+    "청춘",
+    "죽음",
+    "우정",
+    "비밀",
+    "일기"
+   ],
+   "description": "우연히 반 친구의 투병 일기를 보게 된 소년과 그녀의 마지막 봄.",
+   "cover": "images/covers/160.jpg",
+   "publisher": "소미미디어",
+   "isbn": "9791157107223"
+  },
+  {
+   "id": 161,
+   "title": "은하철도의 밤",
+   "author": "미야자와 겐지",
+   "year": 1934,
+   "country": "일본",
+   "genre": "동화",
+   "keywords": [
+    "우주",
+    "우정",
+    "여행",
+    "기차",
+    "죽음"
+   ],
+   "description": "소년 조반니와 친구 캄파넬라가 은하를 달리는 기차를 타고 떠나는 여행.",
+   "cover": "images/covers/161.jpg",
+   "publisher": "비룡소",
+   "isbn": "9788949141015"
+  },
+  {
+   "id": 162,
+   "title": "설국",
+   "author": "가와바타 야스나리",
+   "year": 1937,
+   "country": "일본",
+   "genre": "고전",
+   "keywords": [
+    "겨울",
+    "사랑",
+    "고독",
+    "눈",
+    "아름다움"
+   ],
+   "description": "눈 덮인 온천 마을에서 시마무라가 게이샤 고마코와 만나며 느끼는 허무와 아름다움.",
+   "cover": "images/covers/162.jpg",
+   "publisher": "민음사",
+   "isbn": "9788937460616"
+  },
+  {
+   "id": 163,
+   "title": "나는 고양이로소이다",
+   "author": "나쓰메 소세키",
+   "year": 1905,
+   "country": "일본",
+   "genre": "고전",
+   "keywords": [
+    "고양이",
+    "풍자",
+    "유머",
+    "사회",
+    "동물"
+   ],
+   "description": "이름 없는 고양이의 눈으로 주인과 그 주변 지식인들을 풍자한 소설.",
+   "cover": "images/covers/163.jpg",
+   "publisher": "열린책들",
+   "isbn": "9788932925738"
+  },
+  {
+   "id": 164,
+   "title": "마음",
+   "author": "나쓰메 소세키",
+   "year": 1914,
+   "country": "일본",
+   "genre": "고전",
+   "keywords": [
+    "고독",
+    "죄책감",
+    "우정",
+    "편지",
+    "마음"
+   ],
+   "description": "대학생 '나'가 '선생님'과 만나며 그의 오래된 비밀에 다가가는 이야기.",
+   "cover": "images/covers/164.jpg",
+   "publisher": "열린책들",
+   "isbn": "9788932923918"
+  },
+  {
+   "id": 165,
+   "title": "아Q정전",
+   "author": "루쉰",
+   "year": 1921,
+   "country": "중국",
+   "genre": "고전",
+   "keywords": [
+    "풍자",
+    "사회",
+    "혁명",
+    "정신승리",
+    "역사"
+   ],
+   "description": "늘 정신 승리로 패배를 견디는 날품팔이 아Q를 통해 당시 중국 사회를 풍자했다.",
+   "cover": "images/covers/165.jpg",
+   "publisher": "문학동네",
+   "isbn": "9788954614122"
+  },
+  {
+   "id": 166,
+   "title": "인생",
+   "author": "위화",
+   "year": 1993,
+   "country": "중국",
+   "genre": "소설",
+   "keywords": [
+    "삶",
+    "가족",
+    "역사",
+    "상실",
+    "운명"
+   ],
+   "description": "가산을 탕진한 푸구이가 격동의 중국 현대사를 지나며 가족을 하나둘 잃어 가는 이야기.",
+   "cover": "images/covers/166.jpg",
+   "publisher": "푸른숲",
+   "isbn": "9791156754312"
+  },
+  {
+   "id": 167,
+   "title": "허삼관 매혈기",
+   "author": "위화",
+   "year": 1995,
+   "country": "중국",
+   "genre": "소설",
+   "keywords": [
+    "가족",
+    "아버지",
+    "가난",
+    "유머",
+    "역사"
+   ],
+   "description": "가족을 위해 피를 팔아 고비를 넘기는 허삼관의 이야기.",
+   "cover": "images/covers/167.jpg",
+   "publisher": "푸른숲",
+   "isbn": "9788971847244"
+  },
+  {
+   "id": 168,
+   "title": "연을 쫓는 아이",
+   "author": "할레드 호세이니",
+   "year": 2003,
+   "country": "미국",
+   "genre": "소설",
+   "keywords": [
+    "우정",
+    "죄책감",
+    "전쟁",
+    "구원",
+    "아프가니스탄"
+   ],
+   "description": "카불에서 함께 자란 아미르와 하산, 그리고 오랜 죄책감에 대한 이야기.",
+   "cover": "images/covers/168.jpg",
+   "publisher": "현대문학",
+   "isbn": "9791167901187"
+  },
+  {
+   "id": 169,
+   "title": "빌러비드",
+   "author": "토니 모리슨",
+   "year": 1987,
+   "country": "미국",
+   "genre": "소설",
+   "keywords": [
+    "노예제",
+    "엄마",
+    "기억",
+    "유령",
+    "역사"
+   ],
+   "description": "노예제의 상처를 안고 사는 세서와 그 집에 찾아온 수수께끼의 소녀 빌러비드.",
+   "cover": "images/covers/169.jpg",
+   "publisher": "문학동네",
+   "isbn": "9788954624398"
+  },
+  {
+   "id": 170,
+   "title": "가재가 노래하는 곳",
+   "author": "델리아 오언스",
+   "year": 2018,
+   "country": "미국",
+   "genre": "소설",
+   "keywords": [
+    "자연",
+    "고독",
+    "습지",
+    "사랑",
+    "미스터리"
+   ],
+   "description": "노스캐롤라이나 습지에서 홀로 자란 소녀 카야와 마을에서 일어난 죽음.",
+   "cover": "images/covers/170.jpg",
+   "publisher": "살림",
+   "isbn": "9788952240569"
+  },
+  {
+   "id": 171,
+   "title": "우리는 모두 페미니스트가 되어야 합니다",
+   "author": "치마만다 응고지 아디치에",
+   "year": 2014,
+   "country": "나이지리아",
+   "genre": "에세이",
+   "keywords": [
+    "여성",
+    "평등",
+    "사회",
+    "대화",
+    "문화"
+   ],
+   "description": "성별 고정관념을 짚으며 모두를 위한 페미니즘을 이야기한 강연을 옮긴 책.",
+   "cover": "images/covers/171.jpg",
+   "publisher": "창비",
+   "isbn": "9788936472795"
+  },
+  {
+   "id": 172,
+   "title": "나의 눈부신 친구",
+   "author": "엘레나 페란테",
+   "year": 2011,
+   "country": "이탈리아",
+   "genre": "소설",
+   "keywords": [
+    "우정",
+    "여성",
+    "성장",
+    "나폴리",
+    "가난"
+   ],
+   "description": "1950년대 나폴리 변두리에서 자란 두 소녀 레누와 릴라의 우정.",
+   "cover": "images/covers/172.jpg",
+   "publisher": "한길사",
+   "isbn": "9788935669738"
+  },
+  {
+   "id": 173,
+   "title": "단순한 열정",
+   "author": "아니 에르노",
+   "year": 1991,
+   "country": "프랑스",
+   "genre": "소설",
+   "keywords": [
+    "사랑",
+    "기다림",
+    "욕망",
+    "기억",
+    "여성"
+   ],
+   "description": "한 남자를 기다리며 보낸 시간을 담담하고 정확하게 기록한 짧은 글.",
+   "cover": "images/covers/173.jpg",
+   "publisher": "문학동네",
+   "isbn": "9788954619585"
+  },
+  {
+   "id": 174,
+   "title": "그리스인 조르바",
+   "author": "니코스 카잔차키스",
+   "year": 1946,
+   "country": "그리스",
+   "genre": "고전",
+   "keywords": [
+    "자유",
+    "삶",
+    "우정",
+    "춤",
+    "여행"
+   ],
+   "description": "책상물림 '나'와 자유로운 영혼 조르바가 크레타섬에서 함께 보내는 시간.",
+   "cover": "images/covers/174.jpg",
+   "publisher": "열린책들",
+   "isbn": "9788932909349"
+  },
+  {
+   "id": 175,
+   "title": "마담 보바리",
+   "author": "귀스타브 플로베르",
+   "year": 1857,
+   "country": "프랑스",
+   "genre": "고전",
+   "keywords": [
+    "결혼",
+    "욕망",
+    "권태",
+    "여성",
+    "비극"
+   ],
+   "description": "소설 속 낭만적인 사랑을 꿈꾸던 엠마 보바리가 지루한 결혼 생활에서 벗어나려 한다.",
+   "cover": "images/covers/175.jpg",
+   "publisher": "민음사",
+   "isbn": "9788937460364"
+  },
+  {
+   "id": 176,
+   "title": "적과 흑",
+   "author": "스탕달",
+   "year": 1830,
+   "country": "프랑스",
+   "genre": "고전",
+   "keywords": [
+    "야망",
+    "계급",
+    "사랑",
+    "청춘",
+    "권력"
+   ],
+   "description": "목수의 아들 쥘리앵 소렐이 출세를 꿈꾸며 사랑과 야망 사이를 오간다.",
+   "cover": "images/covers/176.jpg",
+   "publisher": "민음사",
+   "isbn": "9788937460951"
+  },
+  {
+   "id": 177,
+   "title": "전쟁과 평화",
+   "author": "레프 톨스토이",
+   "year": 1869,
+   "country": "러시아",
+   "genre": "고전",
+   "keywords": [
+    "전쟁",
+    "역사",
+    "사랑",
+    "가족",
+    "운명"
+   ],
+   "description": "나폴레옹 전쟁기 러시아 귀족 가문들의 삶과 사랑을 그린 대작.",
+   "cover": "images/covers/177.jpg",
+   "publisher": "문학동네",
+   "isbn": "9788954642576"
+  },
+  {
+   "id": 178,
+   "title": "이반 일리치의 죽음",
+   "author": "레프 톨스토이",
+   "year": 1886,
+   "country": "러시아",
+   "genre": "고전",
+   "keywords": [
+    "죽음",
+    "삶",
+    "의미",
+    "고독",
+    "가족"
+   ],
+   "description": "평범하게 성공한 판사 이반 일리치가 병을 얻은 뒤 지나온 삶을 되돌아본다.",
+   "cover": "images/covers/178.jpg",
+   "publisher": "민음사",
+   "isbn": "9788937464386"
+  },
+  {
+   "id": 179,
+   "title": "지하로부터의 수기",
+   "author": "표도르 도스토옙스키",
+   "year": 1864,
+   "country": "러시아",
+   "genre": "고전",
+   "keywords": [
+    "고독",
+    "심리",
+    "반항",
+    "철학",
+    "자의식"
+   ],
+   "description": "사회에서 물러나 지하에 틀어박힌 한 남자의 신랄한 고백.",
+   "cover": "images/covers/179.jpg",
+   "publisher": "민음사",
+   "isbn": "9788937462399"
+  },
+  {
+   "id": 180,
+   "title": "거장과 마르가리타",
+   "author": "미하일 불가코프",
+   "year": 1967,
+   "country": "러시아",
+   "genre": "고전",
+   "keywords": [
+    "악마",
+    "사랑",
+    "풍자",
+    "모스크바",
+    "예술"
+   ],
+   "description": "악마 볼란드 일행이 1930년대 모스크바에 나타나 소동을 벌이는 환상 풍자 소설.",
+   "cover": "images/covers/180.jpg",
+   "publisher": "민음사",
+   "isbn": "9788937462542"
+  },
+  {
+   "id": 181,
+   "title": "군주론",
+   "author": "니콜로 마키아벨리",
+   "year": 1532,
+   "country": "이탈리아",
+   "genre": "인문",
+   "keywords": [
+    "권력",
+    "정치",
+    "지도자",
+    "역사",
+    "현실"
+   ],
+   "description": "권력을 얻고 지키는 방법을 냉정하게 분석한 정치 고전.",
+   "cover": "images/covers/181.jpg",
+   "publisher": "을유문화사",
+   "isbn": "9788932452487"
+  },
+  {
+   "id": 182,
+   "title": "자기만의 방",
+   "author": "버지니아 울프",
+   "year": 1929,
+   "country": "영국",
+   "genre": "에세이",
+   "keywords": [
+    "여성",
+    "글쓰기",
+    "자유",
+    "돈",
+    "공간"
+   ],
+   "description": "여성이 글을 쓰려면 돈과 자기만의 방이 필요하다는 울프의 강연을 바탕으로 한 에세이.",
+   "cover": "images/covers/182.jpg",
+   "publisher": "민음사",
+   "isbn": "9788937429040"
+  },
+  {
+   "id": 183,
+   "title": "댈러웨이 부인",
+   "author": "버지니아 울프",
+   "year": 1925,
+   "country": "영국",
+   "genre": "고전",
+   "keywords": [
+    "하루",
+    "기억",
+    "런던",
+    "의식",
+    "파티"
+   ],
+   "description": "파티를 준비하는 클라리사 댈러웨이의 하루를 의식의 흐름으로 따라간다.",
+   "cover": "images/covers/183.jpg",
+   "publisher": "민음사",
+   "isbn": "9788937464843"
+  },
+  {
+   "id": 184,
+   "title": "어둠의 심연",
+   "author": "조지프 콘래드",
+   "year": 1899,
+   "country": "영국",
+   "genre": "고전",
+   "keywords": [
+    "제국",
+    "어둠",
+    "강",
+    "광기",
+    "여행"
+   ],
+   "description": "콩고강을 거슬러 올라가 상아 무역상 커츠를 찾아가는 말로의 이야기.",
+   "cover": "images/covers/184.jpg",
+   "publisher": "을유문화사",
+   "isbn": "9788932403397"
+  },
+  {
+   "id": 185,
+   "title": "시계태엽 오렌지",
+   "author": "앤서니 버지스",
+   "year": 1962,
+   "country": "영국",
+   "genre": "소설",
+   "keywords": [
+    "폭력",
+    "자유",
+    "청춘",
+    "디스토피아",
+    "선택"
+   ],
+   "description": "폭력을 일삼던 소년 알렉스가 국가의 교정 실험 대상이 된다.",
+   "cover": "images/covers/185.jpg",
+   "publisher": "민음사",
+   "isbn": "9788937461125"
+  },
+  {
+   "id": 186,
+   "title": "안드로이드는 전기양의 꿈을 꾸는가?",
+   "author": "필립 K. 딕",
+   "year": 1968,
+   "country": "미국",
+   "genre": "SF",
+   "keywords": [
+    "AI",
+    "인간",
+    "로봇",
+    "미래",
+    "정체성"
+   ],
+   "description": "도망친 안드로이드를 쫓는 현상금 사냥꾼 릭 데커드가 인간다움이란 무엇인지 묻게 된다.",
+   "cover": "images/covers/186.jpg",
+   "publisher": "폴라북스",
+   "isbn": "9788993094435"
+  },
+  {
+   "id": 187,
+   "title": "어둠의 왼손",
+   "author": "어슐러 K. 르 귄",
+   "year": 1969,
+   "country": "미국",
+   "genre": "SF",
+   "keywords": [
+    "성별",
+    "외계",
+    "우정",
+    "겨울",
+    "문화"
+   ],
+   "description": "성별이 고정되지 않은 사람들이 사는 겨울 행성 게센에 파견된 외교관의 이야기.",
+   "cover": "images/covers/187.jpg",
+   "publisher": "시공사",
+   "isbn": "9788952771827"
+  },
+  {
+   "id": 188,
+   "title": "어스시의 마법사",
+   "author": "어슐러 K. 르 귄",
+   "year": 1968,
+   "country": "미국",
+   "genre": "판타지",
+   "keywords": [
+    "마법",
+    "성장",
+    "그림자",
+    "바다",
+    "이름"
+   ],
+   "description": "재능 있는 소년 게드가 마법 학교에서 풀어 버린 그림자를 쫓는 여정.",
+   "cover": "images/covers/188.jpg",
+   "publisher": "황금가지",
+   "isbn": "9788982731914"
+  },
+  {
+   "id": 189,
+   "title": "엔더의 게임",
+   "author": "오슨 스콧 카드",
+   "year": 1985,
+   "country": "미국",
+   "genre": "SF",
+   "keywords": [
+    "우주",
+    "전쟁",
+    "아이",
+    "게임",
+    "외계"
+   ],
+   "description": "외계 종족과의 전쟁을 위해 훈련받는 천재 소년 엔더의 이야기.",
+   "cover": "images/covers/189.jpg",
+   "publisher": "시공사",
+   "isbn": "9788952708526"
+  },
+  {
+   "id": 190,
+   "title": "솔라리스",
+   "author": "스타니스와프 렘",
+   "year": 1961,
+   "country": "폴란드",
+   "genre": "SF",
+   "keywords": [
+    "우주",
+    "외계",
+    "기억",
+    "바다",
+    "인간"
+   ],
+   "description": "바다로 뒤덮인 행성 솔라리스의 연구 기지에서 벌어지는 기묘한 일들.",
+   "cover": "images/covers/190.jpg",
+   "publisher": "민음사",
+   "isbn": "9788937444708"
+  },
+  {
+   "id": 191,
+   "title": "나는 전설이다",
+   "author": "리처드 매드슨",
+   "year": 1954,
+   "country": "미국",
+   "genre": "SF",
+   "keywords": [
+    "고독",
+    "생존",
+    "흡혈귀",
+    "종말",
+    "인간"
+   ],
+   "description": "전염병으로 인류가 흡혈귀가 된 세상에서 홀로 살아남은 남자의 이야기.",
+   "cover": "images/covers/191.jpg",
+   "publisher": "황금가지",
+   "isbn": "9788982738562"
+  },
+  {
+   "id": 192,
+   "title": "쥬라기 공원",
+   "author": "마이클 크라이튼",
+   "year": 1990,
+   "country": "미국",
+   "genre": "SF",
+   "keywords": [
+    "공룡",
+    "과학",
+    "생명",
+    "재난",
+    "모험"
+   ],
+   "description": "유전공학으로 되살린 공룡들의 테마파크에서 벌어지는 재난.",
+   "publisher": "김영사",
+   "isbn": "9788934903291",
+   "cover": "images/covers/192.jpg"
+  },
+  {
+   "id": 193,
+   "title": "레베카",
+   "author": "대프니 듀 모리에",
+   "year": 1938,
+   "country": "영국",
+   "genre": "미스터리",
+   "keywords": [
+    "저택",
+    "질투",
+    "기억",
+    "비밀",
+    "결혼"
+   ],
+   "description": "부유한 홀아비와 결혼한 젊은 여인이 저택 맨덜리에 드리운 전처 레베카의 그림자와 마주한다.",
+   "cover": "images/covers/193.jpg",
+   "publisher": "현대문학",
+   "isbn": "4808972756576"
+  },
+  {
+   "id": 194,
+   "title": "Y의 비극",
+   "author": "엘러리 퀸",
+   "year": 1932,
+   "country": "미국",
+   "genre": "미스터리",
+   "keywords": [
+    "추리",
+    "가족",
+    "범죄",
+    "탐정",
+    "독"
+   ],
+   "description": "기괴한 해터 가문에서 잇달아 벌어지는 사건을 은퇴한 배우 드루리 레인이 추리한다.",
+   "cover": "images/covers/194.jpg",
+   "publisher": "검은숲",
+   "isbn": "9788952768711"
+  },
+  {
+   "id": 195,
+   "title": "13계단",
+   "author": "다카노 가즈아키",
+   "year": 2001,
+   "country": "일본",
+   "genre": "미스터리",
+   "keywords": [
+    "사형",
+    "정의",
+    "범죄",
+    "추리",
+    "속죄"
+   ],
+   "description": "사형수의 누명을 벗기려는 전직 교도관과 가석방된 청년의 조사.",
+   "cover": "images/covers/195.jpg",
+   "publisher": "황금가지",
+   "isbn": "9791170525912"
+  },
+  {
+   "id": 196,
+   "title": "화차",
+   "author": "미야베 미유키",
+   "year": 1992,
+   "country": "일본",
+   "genre": "미스터리",
+   "keywords": [
+    "돈",
+    "빚",
+    "정체성",
+    "추리",
+    "사회"
+   ],
+   "description": "사라진 약혼녀를 찾던 형사가 그녀가 다른 사람의 이름으로 살아왔음을 알게 된다.",
+   "cover": "images/covers/196.jpg",
+   "publisher": "문학동네",
+   "isbn": "9788954617437"
+  },
+  {
+   "id": 197,
+   "title": "호모 데우스",
+   "author": "유발 하라리",
+   "year": 2015,
+   "country": "이스라엘",
+   "genre": "인문",
+   "keywords": [
+    "미래",
+    "기술",
+    "인간",
+    "AI",
+    "역사"
+   ],
+   "description": "굶주림·질병·전쟁을 넘어선 인류가 다음에 무엇을 추구할지 묻는 책.",
+   "cover": "images/covers/197.jpg",
+   "publisher": "김영사",
+   "isbn": "9788934977841"
+  },
+  {
+   "id": 198,
+   "title": "거꾸로 읽는 세계사",
+   "author": "유시민",
+   "year": 1988,
+   "country": "한국",
+   "genre": "인문",
+   "keywords": [
+    "역사",
+    "세계",
+    "정치",
+    "사회",
+    "전쟁"
+   ],
+   "description": "근현대 세계사의 굵직한 사건들을 비판적인 시각으로 다시 읽는 책.",
+   "cover": "images/covers/198.jpg",
+   "publisher": "돌베개",
+   "isbn": "9791191438406"
+  },
+  {
+   "id": 199,
+   "title": "이토록 평범한 미래",
+   "author": "김연수",
+   "year": 2022,
+   "country": "한국",
+   "genre": "소설",
+   "keywords": [
+    "시간",
+    "미래",
+    "사랑",
+    "기억",
+    "희망"
+   ],
+   "description": "시간과 미래, 그리고 평범한 삶을 사랑하는 법을 이야기하는 김연수의 소설집.",
+   "cover": "images/covers/199.jpg",
+   "publisher": "문학동네",
+   "isbn": "9788954680004"
+  },
+  {
+   "id": 200,
+   "title": "떨림과 울림",
+   "author": "김상욱",
+   "year": 2018,
+   "country": "한국",
+   "genre": "과학",
+   "keywords": [
+    "물리",
+    "우주",
+    "과학",
+    "시간",
+    "빛"
+   ],
+   "description": "빛과 원자, 시간과 우주까지 물리학의 핵심 개념을 인문학적 시선으로 풀어낸 책.",
+   "cover": "images/covers/200.jpg",
+   "publisher": "동아시아",
+   "isbn": "9788962622508"
+  },
+  {
+   "id": 201,
+   "title": "사람, 장소, 환대",
+   "author": "김현경",
+   "year": 2015,
+   "country": "한국",
+   "genre": "인문",
+   "keywords": [
+    "환대",
+    "사회",
+    "인간",
+    "관계",
+    "존엄"
+   ],
+   "description": "사람이 된다는 것은 사회 안에 자리를 갖는 것이라는 관점에서 환대의 의미를 묻는 책.",
+   "cover": "images/covers/201.jpg",
+   "publisher": "문학과지성사",
+   "isbn": "9788932027265"
+  },
+  {
+   "id": 202,
+   "title": "이처럼 사소한 것들",
+   "author": "클레어 키건",
+   "year": 2021,
+   "country": "아일랜드",
+   "genre": "소설",
+   "keywords": [
+    "크리스마스",
+    "양심",
+    "가족",
+    "용기",
+    "겨울"
+   ],
+   "description": "1985년 아일랜드의 작은 마을, 석탄 상인 빌 펄롱이 크리스마스 무렵 수녀원에서 목격한 일.",
+   "cover": "images/covers/202.jpg",
+   "publisher": "다산책방",
+   "isbn": "9791130646381"
+  },
+  {
+   "id": 203,
+   "title": "맡겨진 소녀",
+   "author": "클레어 키건",
+   "year": 2010,
+   "country": "아일랜드",
+   "genre": "소설",
+   "keywords": [
+    "아이",
+    "가족",
+    "여름",
+    "돌봄",
+    "사랑"
+   ],
+   "description": "먼 친척 부부에게 맡겨진 소녀가 처음으로 따뜻한 돌봄을 경험하는 여름.",
+   "cover": "images/covers/203.jpg",
+   "publisher": "다산책방",
+   "isbn": "9791130698199"
+  },
+  {
+   "id": 204,
+   "title": "빛의 제국",
+   "author": "김영하",
+   "year": 2006,
+   "country": "한국",
+   "genre": "소설",
+   "keywords": [
+    "분단",
+    "간첩",
+    "정체성",
+    "도시",
+    "하루"
+   ],
+   "description": "서울에서 평범하게 살던 남파 간첩 기영이 귀환 명령을 받은 하루.",
+   "cover": "images/covers/204.jpg",
+   "publisher": "문학동네",
+   "isbn": "9788954610155"
+  },
+  {
+   "id": 205,
+   "title": "여행의 이유",
+   "author": "김영하",
+   "year": 2019,
+   "country": "한국",
+   "genre": "에세이",
+   "keywords": [
+    "여행",
+    "삶",
+    "글쓰기",
+    "기억",
+    "자유"
+   ],
+   "description": "소설가 김영하가 여행에 대해 오래 생각해 온 것들을 담은 산문집.",
+   "cover": "images/covers/205.jpg",
+   "publisher": "복복서가",
+   "isbn": "9791191114591"
+  },
+  {
+   "id": 206,
+   "title": "피프티 피플",
+   "author": "정세랑",
+   "year": 2016,
+   "country": "한국",
+   "genre": "소설",
+   "keywords": [
+    "병원",
+    "사람",
+    "관계",
+    "일상",
+    "연결"
+   ],
+   "description": "한 대학병원을 중심으로 이어진 쉰 명 남짓한 사람들의 이야기.",
+   "cover": "images/covers/206.jpg",
+   "publisher": "창비",
+   "isbn": "9788936434540"
+  },
+  {
+   "id": 207,
+   "title": "구의 증명",
+   "author": "최진영",
+   "year": 2015,
+   "country": "한국",
+   "genre": "소설",
+   "keywords": [
+    "사랑",
+    "죽음",
+    "가난",
+    "애도",
+    "몸"
+   ],
+   "description": "서로밖에 없던 구와 담, 두 사람의 사랑과 애도에 관한 이야기.",
+   "cover": "images/covers/207.jpg",
+   "publisher": "은행나무",
+   "isbn": "9788956608556"
+  },
+  {
+   "id": 208,
+   "title": "저주토끼",
+   "author": "정보라",
+   "year": 2017,
+   "country": "한국",
+   "genre": "판타지",
+   "keywords": [
+    "저주",
+    "공포",
+    "복수",
+    "환상",
+    "단편"
+   ],
+   "description": "기묘하고 섬뜩한 이야기들을 모은 정보라의 소설집.",
+   "cover": "images/covers/208.jpg",
+   "publisher": "래빗홀",
+   "isbn": "9791168340947"
+  },
+  {
+   "id": 209,
+   "title": "천 개의 파랑",
+   "author": "천선란",
+   "year": 2020,
+   "country": "한국",
+   "genre": "SF",
+   "keywords": [
+    "로봇",
+    "말",
+    "경주",
+    "가족",
+    "위로"
+   ],
+   "description": "경주마 투데이와 기수 로봇 콜리, 그리고 그들을 지키려는 사람들의 이야기.",
+   "cover": "images/covers/209.jpg",
+   "publisher": "허블",
+   "isbn": "9791190090261"
+  },
+  {
+   "id": 210,
+   "title": "일의 기쁨과 슬픔",
+   "author": "장류진",
+   "year": 2019,
+   "country": "한국",
+   "genre": "소설",
+   "keywords": [
+    "일",
+    "회사",
+    "돈",
+    "청춘",
+    "도시"
+   ],
+   "description": "판교 IT 회사를 배경으로 한 표제작 등 일하는 사람들의 이야기를 담은 소설집.",
+   "cover": "images/covers/210.jpg",
+   "publisher": "창비",
+   "isbn": "9788936438036"
+  },
+  {
+   "id": 211,
+   "title": "연년세세",
+   "author": "황정은",
+   "year": 2020,
+   "country": "한국",
+   "genre": "소설",
+   "keywords": [
+    "가족",
+    "엄마",
+    "세대",
+    "여성",
+    "일상"
+   ],
+   "description": "순자와 그 딸들, 한 가족의 여러 세대에 걸친 삶을 그린 연작.",
+   "cover": "images/covers/211.jpg",
+   "publisher": "창비",
+   "isbn": "9788936434441"
+  },
+  {
+   "id": 212,
+   "title": "나의 문화유산답사기 1",
+   "author": "유홍준",
+   "year": 1993,
+   "country": "한국",
+   "genre": "인문",
+   "keywords": [
+    "여행",
+    "역사",
+    "문화",
+    "유적",
+    "한국"
+   ],
+   "description": "남도에서 시작해 우리 문화유산을 직접 걸으며 소개하는 답사 기행.",
+   "cover": "images/covers/212.jpg",
+   "publisher": "창비",
+   "isbn": "9788936472016"
+  },
+  {
+   "id": 213,
+   "title": "하늘과 바람과 별과 시",
+   "author": "윤동주",
+   "year": 1948,
+   "country": "한국",
+   "genre": "시",
+   "keywords": [
+    "별",
+    "부끄러움",
+    "청춘",
+    "시대",
+    "그리움"
+   ],
+   "description": "윤동주가 남긴 시를 모아 세상을 떠난 뒤 펴낸 유고 시집.",
+   "cover": "images/covers/213.jpg",
+   "publisher": "열린책들",
+   "isbn": "9788932922300"
+  },
+  {
+   "id": 214,
+   "title": "진달래꽃",
+   "author": "김소월",
+   "year": 1925,
+   "country": "한국",
+   "genre": "시",
+   "keywords": [
+    "이별",
+    "그리움",
+    "자연",
+    "사랑",
+    "민요"
+   ],
+   "description": "김소월이 생전에 펴낸 유일한 시집.",
+   "cover": "images/covers/214.jpg",
+   "publisher": "열린책들",
+   "isbn": "9788932922126"
+  },
+  {
+   "id": 215,
+   "title": "입 속의 검은 잎",
+   "author": "기형도",
+   "year": 1989,
+   "country": "한국",
+   "genre": "시",
+   "keywords": [
+    "청춘",
+    "죽음",
+    "도시",
+    "고독",
+    "안개"
+   ],
+   "description": "스물아홉에 세상을 떠난 기형도의 유고 시집.",
+   "cover": "images/covers/215.jpg",
+   "publisher": "문학과지성사",
+   "isbn": "9788932003979"
+  },
+  {
+   "id": 216,
+   "title": "서랍에 저녁을 넣어 두었다",
+   "author": "한강",
+   "year": 2013,
+   "country": "한국",
+   "genre": "시",
+   "keywords": [
+    "저녁",
+    "고요",
+    "몸",
+    "슬픔",
+    "빛"
+   ],
+   "description": "소설가 한강의 첫 시집.",
+   "cover": "images/covers/216.jpg",
+   "publisher": "문학과지성사",
+   "isbn": "9788932024639"
+  },
+  {
+   "id": 217,
+   "title": "어떻게 죽을 것인가",
+   "author": "아툴 가완디",
+   "year": 2014,
+   "country": "미국",
+   "genre": "인문",
+   "keywords": [
+    "죽음",
+    "노년",
+    "의료",
+    "존엄",
+    "삶"
+   ],
+   "description": "외과의사가 늙음과 죽음 앞에서 좋은 삶의 마무리를 고민한 책.",
+   "cover": "images/covers/217.jpg",
+   "publisher": "부키",
+   "isbn": "9788960514799"
+  },
+  {
+   "id": 218,
+   "title": "숨결이 바람 될 때",
+   "author": "폴 칼라니티",
+   "year": 2016,
+   "country": "미국",
+   "genre": "에세이",
+   "keywords": [
+    "죽음",
+    "의사",
+    "의미",
+    "삶",
+    "가족"
+   ],
+   "description": "서른여섯에 폐암 진단을 받은 신경외과 의사가 남긴 기록.",
+   "cover": "images/covers/218.jpg",
+   "publisher": "흐름출판",
+   "isbn": "9788965961956"
+  },
+  {
+   "id": 219,
+   "title": "우리는 왜 잠을 자야 할까",
+   "author": "매슈 워커",
+   "year": 2017,
+   "country": "영국",
+   "genre": "과학",
+   "keywords": [
+    "잠",
+    "뇌",
+    "건강",
+    "꿈",
+    "과학"
+   ],
+   "description": "수면 과학자가 잠이 몸과 뇌에 하는 일을 설명한 책.",
+   "cover": "images/covers/219.jpg",
+   "publisher": "열린책들",
+   "isbn": "9788932919584"
+  },
+  {
+   "id": 220,
+   "title": "이상한 정상가족",
+   "author": "김희경",
+   "year": 2017,
+   "country": "한국",
+   "genre": "인문",
+   "keywords": [
+    "가족",
+    "아이",
+    "사회",
+    "인권",
+    "제도"
+   ],
+   "description": "한국 사회의 '정상가족' 신화가 아이와 개인에게 남기는 그늘을 짚는 책.",
+   "cover": "images/covers/220.jpg",
+   "publisher": "동아시아",
+   "isbn": "9788962622096"
+  }
+ ]
+}

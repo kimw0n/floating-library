@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>떠다니는 서재</title>
+  <meta name="description" content="수백 권의 책이 떠 있는 3D 공간을 유영하며, 키워드를 띄우면 그 키워드와 연결된 책들이 실로 이어지는 책 탐색 사이트">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+  <link rel="stylesheet" href="css/style.css?v=6">
+  <script type="importmap">
+    { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js" } }
+  </script>
+  <script type="module" src="js/app.js?v=6"></script>
+</head>
+<body>
+  <a class="skip-link" href="#search-input">키워드 검색으로 바로가기</a>
+
+  <header class="header">
+    <h1 class="header__title">떠다니는 서재</h1>
+    <nav class="header__nav" aria-label="화면 제어">
+      <button class="header__btn header__btn--active" id="grid-toggle" type="button" aria-pressed="true">격자</button>
+      <button class="header__btn" id="reset-view" type="button">처음 자리로</button>
+      <button class="header__btn" id="motion-toggle" type="button" aria-pressed="false">멈춤</button>
+      <button class="header__btn" id="clear-all" type="button">모두 지우기</button>
+    </nav>
+  </header>
+
+  <main class="main">
+    <section class="scene" id="scene" aria-label="책들이 떠 있는 3D 공간">
+      <!-- three.js 캔버스는 scene.js 가 이 자리에 넣는다 -->
+      <div class="scene__labels" id="scene-labels" aria-hidden="true">
+        <p class="tooltip" id="tooltip"></p>
+      </div>
+      <ul class="scene__hint" id="scene-hint" aria-label="조작 방법">
+        <li class="scene__hint-item"><span class="scene__hint-key">드래그</span> 둘러보기</li>
+        <li class="scene__hint-item"><span class="scene__hint-key">스크롤 · 핀치</span> 앞뒤로 유영</li>
+        <li class="scene__hint-item"><span class="scene__hint-key">클릭</span> 책 정보</li>
+      </ul>
+      <p class="scene__status" id="scene-status" role="status" aria-live="polite"></p>
+
+      <!-- 키보드 사용자용 책 목록: Tab 으로 고르면 그 책 앞으로 날아간다 -->
+      <nav class="book-list" aria-label="책 목록 (Tab 으로 이동, Enter 로 정보 보기)">
+        <ul class="book-list__items" id="book-list"></ul>
+      </nav>
+    </section>
+
+    <section class="finder" aria-labelledby="finder-title">
+      <h2 class="visually-hidden" id="finder-title">키워드 띄우기</h2>
+      <form class="finder__form" id="finder-form" novalidate>
+        <label class="visually-hidden" for="search-input">책과 연결할 키워드</label>
+        <input class="finder__input" id="search-input" name="keyword" type="search"
+               required maxlength="20" autocomplete="off"
+               placeholder="키워드를 띄워 보세요" aria-describedby="finder-message">
+        <button class="finder__submit" type="submit">띄우기</button>
+      </form>
+      <p class="finder__message" id="finder-message" aria-live="assertive"></p>
+      <ul class="finder__chips" id="finder-chips" aria-label="띄운 키워드 목록"></ul>
+    </section>
+  </main>
+
+  <aside class="detail" id="detail" aria-labelledby="detail-title" inert>
+    <button class="detail__close" id="detail-close" type="button" aria-label="책 정보 닫기">×</button>
+    <figure class="detail__figure">
+      <div class="detail__cover cover" id="detail-cover"></div>
+      <figcaption class="detail__edition" id="detail-edition"></figcaption>
+    </figure>
+    <p class="detail__meta" id="detail-meta"></p>
+    <h2 class="detail__title" id="detail-title"></h2>
+    <p class="detail__author" id="detail-author"></p>
+    <p class="detail__desc" id="detail-desc"></p>
+    <h3 class="detail__subtitle">키워드 <span class="detail__subnote">눌러서 띄우기</span></h3>
+    <ul class="detail__keywords" id="detail-keywords"></ul>
+  </aside>
+
+  <footer class="footer">
+    <p class="footer__text">© 2026 떠다니는 서재 · 웹퍼블리싱 기말 프로젝트</p>
+    <p class="footer__text">책 표지 이미지 출처: 카카오 책 검색(Daum 책) · 표지의 저작권은 각 출판사에 있습니다</p>
+  </footer>
+</body>
+</html>
